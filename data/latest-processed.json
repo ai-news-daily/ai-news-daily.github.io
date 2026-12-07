@@ -1,9 +1,2504 @@
 {
-  "crawledAt": "2026-12-07T07:24:24.452Z",
+  "crawledAt": "2026-12-07T21:36:42.741Z",
   "totalSources": 70,
-  "totalArticles": 882,
+  "totalArticles": 932,
   "aiFilterUsed": true,
   "articles": [
+    {
+      "title": "Introducing training, model deployment, and observability capabilities for SageMaker HyperPod EKS in SageMaker Studio",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-training-model-deployment-and-observability-capabilities-for-sagemaker-hyperpod-eks-in-sagemaker-studio/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T21:20:42.000Z",
+      "metaDescription": "Amazon SageMaker HyperPod now brings training job submission, model deployment, and observability into Amazon SageMaker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models,",
+      "category": "model-release",
+      "difficulty": 9,
+      "confidence": 0.5385929536335972,
+      "crawledAt": "2026-12-07T21:36:02.264Z",
+      "id": "snx2bt",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9525690078735352,
+          "index": 17,
+          "word": "Sage",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9877945780754089,
+          "index": 18,
+          "word": "##M",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8396313190460205,
+          "index": 19,
+          "word": "##aker",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8555535674095154,
+          "index": 22,
+          "word": "##P",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.9720999598503113,
+          "index": 27,
+          "word": "Sage",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.988747239112854,
+          "index": 28,
+          "word": "##M",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9497360587120056,
+          "index": 29,
+          "word": "##aker",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Amazon SageMaker HyperPod brings training job submission, model deployment, and observability into Amazon Sage Maker Studio. Data scientists can submit PyTorch and Ray training jobs, deploy models, deploy model deployment and deploy models.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:36:57.405Z"
+    },
+    {
+      "title": "If No Mathematician Reads the AI's Proof, Does It Still Count?",
+      "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T21:14:08.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.3965090746806299,
+      "crawledAt": "2026-12-07T21:36:21.169Z",
+      "id": "etehzs",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:36:57.476Z"
+    },
+    {
+      "title": "How FurtherAI builds AI agents for insurance with GPT-6",
+      "url": "https://www.youtube.com/watch?v=rS0mS78XcGY",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T20:26:37.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 5,
+      "confidence": 0.9619823908036075,
+      "crawledAt": "2026-12-07T21:36:22.588Z",
+      "id": "jdw6wl",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9898824095726013,
+          "index": 2,
+          "word": "Further",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8497560620307922,
+          "index": 3,
+          "word": "##A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9383032321929932,
+          "index": 6,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8498800992965698,
+          "index": 12,
+          "word": "##T",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Discussion about AI models and tools mentioned in the title.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:36:57.698Z"
+    },
+    {
+      "title": "Building Automations with n8n and Activepieces: Which Tool for Which Client?",
+      "url": "https://pub.towardsai.net/building-automations-with-n8n-and-activepieces-which-tool-for-which-client-069bc325163b?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T20:01:01.000Z",
+      "metaDescription": "How two self-hosted platforms handle AI steps, data processing and human approvals.\nContinue reading on Towards AI »",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.3815972700842707,
+      "crawledAt": "2026-12-07T21:36:08.604Z",
+      "id": "e9j1yt",
+      "entities": [],
+      "summary": "How two self-hosted platforms handle AI steps, data processing and human approvals. How two self hosted platforms handle self- hosted platforms.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:37:08.436Z"
+    },
+    {
+      "title": "12 AI System Design Questions I Wish Someone Had Explained to Me Earlier",
+      "url": "https://pub.towardsai.net/12-ai-system-design-questions-i-wish-someone-had-explained-to-me-earlier-e354b5dc5407?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T19:01:01.000Z",
+      "metaDescription": "From RAG hallucinations and AI agents to token costs, scalability, and coding assistants: 12 practical engineering problems, explained…\nContinue reading on Towards AI »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.3789548149332248,
+      "crawledAt": "2026-12-07T21:36:08.683Z",
+      "id": "dk9mz5",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.974827229976654,
+          "index": 2,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9260292053222656,
+          "index": 3,
+          "word": "System",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " From RAG hallucinations and AI agents to token costs, scalability, and coding assistants: 12 practical engineering problems. From R AG hallucinations andAI agents to tokens to token cost, scalable, and scalability: 12 real engineering problems.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:37:30.337Z"
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "source": "MIT Technology Review",
+      "source_domain": "technologyreview.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T18:28:21.000Z",
+      "metaDescription": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information ",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.8907644811687178,
+      "crawledAt": "2026-12-07T21:35:53.453Z",
+      "id": "3qyt69",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9390613436698914,
+          "index": 1,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The Algorithm hides sensitive data like bank information. The Al algorithm hides sensitive information like bank data. The algorithm can be used to help people with reading comprehension and vocabulary.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:37:40.170Z"
+    },
+    {
+      "title": "Developer Builds Claude Skill to Check 740 Jobs, Gets Hired, Then Open-Sources It",
+      "url": "https://ai.plainenglish.io/developer-builds-claude-skill-to-check-740-jobs-gets-hired-then-open-sources-it-6d1199ab4a1d?source=rss----78d064101951---4",
+      "source": "AI in Plain English",
+      "source_domain": "ai.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T18:08:05.000Z",
+      "metaDescription": "Why one developer’s local-first AI pipeline succeeded where “spray-and-pray” auto-appliers fail — and what it reveals about the future of…\nContinue reading on Artificial Intelligence in Plain English ",
+      "category": "developer-tool",
+      "difficulty": 5,
+      "confidence": 0.9796194732998533,
+      "crawledAt": "2026-12-07T21:36:13.442Z",
+      "id": "2xvrog",
+      "entities": [
+        {
+          "entity": "B-PER",
+          "score": 0.9982924461364746,
+          "index": 7,
+          "word": "Claude",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9987224340438843,
+          "index": 8,
+          "word": "Ski",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9734348058700562,
+          "index": 9,
+          "word": "##ll",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " One developer's local-first AI pipeline succeeded where “spray-and-pray’s auto-appliers fail.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:37:50.807Z"
+    },
+    {
+      "title": "7 Programming Legends on AI Coding. Their Predictions Are More Complicated Than You Think.",
+      "url": "https://ai.plainenglish.io/7-programming-legends-on-ai-coding-their-predictions-are-more-complicated-than-you-think-6d58815b88fa?source=rss----78d064101951---4",
+      "source": "AI in Plain English",
+      "source_domain": "ai.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T18:06:18.000Z",
+      "metaDescription": "Seven legendary programmers. Seven different perspectives. One future that will change what being a developer means.\nContinue reading on Artificial Intelligence in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.7801856875821787,
+      "crawledAt": "2026-12-07T21:36:13.533Z",
+      "id": "ujn3lo",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8202040195465088,
+          "index": 5,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9717730283737183,
+          "index": 6,
+          "word": "Co",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Seven legendary programmers. One future that will change what being a developer means. One future will change the way developers work.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:37:58.518Z"
+    },
+    {
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+      "source": "Google AI Blog",
+      "source_domain": "blog.google",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T18:00:00.000Z",
+      "metaDescription": "Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+      "category": "ai-agents",
+      "difficulty": 6,
+      "confidence": 0.2639825288972795,
+      "crawledAt": "2026-12-07T21:35:45.277Z",
+      "id": "o3gn7e",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9975321292877197,
+          "index": 3,
+          "word": "Google",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9111369252204895,
+          "index": 10,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9460800886154175,
+          "index": 11,
+          "word": "Evaluation",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9155545234680176,
+          "index": 12,
+          "word": "In",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8541428446769714,
+          "index": 13,
+          "word": "##tensive",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle. registration is now open.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:38:05.214Z"
+    },
+    {
+      "title": "How to Build a Coding Agent with LangSmith Managed Agents",
+      "url": "https://www.youtube.com/watch?v=iMHmJ11AUNA",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T17:59:00.000Z",
+      "metaDescription": "",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.26372183579474706,
+      "crawledAt": "2026-12-07T21:36:23.468Z",
+      "id": "i43co9",
+      "entities": [],
+      "summary": "Community discussion seeking help or recommendations on AI-related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:38:05.275Z"
+    },
+    {
+      "title": "Paradox admits to AI-assisted writing after Crusader Kings 3 fans get suspicious",
+      "url": "https://arstechnica.com/ai/2026/12/crusader-kings-3-director-admits-undisclosed-ai-use-led-to-low-quality-writing/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T17:52:54.000Z",
+      "metaDescription": "Admission highlights how Steam's AI disclosure rules can be insufficient.",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.7959817240619234,
+      "crawledAt": "2026-12-07T21:35:50.137Z",
+      "id": "7m9hdi",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9884305596351624,
+          "index": 5,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9071800708770752,
+          "index": 10,
+          "word": "Crusade",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8521618247032166,
+          "index": 11,
+          "word": "##r",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Admission highlights how Steam's AI disclosure rules can be insufficient. Admission highlights the need for more information about the rules.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:38:12.871Z"
+    },
+    {
+      "title": "Learn with LangChain Academy",
+      "url": "https://www.youtube.com/shorts/Cg0-Z08xt1I",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T17:26:04.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 6,
+      "confidence": 0.3798289859376945,
+      "crawledAt": "2026-12-07T21:36:23.499Z",
+      "id": "kna48t",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.994419276714325,
+          "index": 4,
+          "word": "Lang",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9920346736907959,
+          "index": 5,
+          "word": "##C",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9825236797332764,
+          "index": 6,
+          "word": "##hai",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9835730195045471,
+          "index": 7,
+          "word": "##n",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9749336838722229,
+          "index": 8,
+          "word": "Academy",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:38:12.920Z"
+    },
+    {
+      "title": "High-performance document and image search using a multi-tiered cache with Amazon Bedrock AgentCore and Amazon ElastiCache",
+      "url": "https://aws.amazon.com/blogs/machine-learning/high-performance-document-and-image-search-using-a-multi-tiered-cache-with-amazon-bedrock-agentcore-and-amazon-elasticache/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T17:08:31.000Z",
+      "metaDescription": "Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question, even when the document has not changed. This post builds a multi-tiered cache on Amazon",
+      "category": "infrastructure",
+      "difficulty": 8,
+      "confidence": 0.6623424110585853,
+      "crawledAt": "2026-12-07T21:36:02.393Z",
+      "id": "1xlp6j",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9099385142326355,
+          "index": 16,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9656715989112854,
+          "index": 17,
+          "word": "Bed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9761418104171753,
+          "index": 18,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9484231472015381,
+          "index": 19,
+          "word": "Agent",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.8964300155639648,
+          "index": 23,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9518085718154907,
+          "index": 24,
+          "word": "El",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9774261713027954,
+          "index": 25,
+          "word": "##ast",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9149570465087891,
+          "index": 26,
+          "word": "##i",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8134180903434753,
+          "index": 27,
+          "word": "##C",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8954631090164185,
+          "index": 28,
+          "word": "##ache",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Conversational document agents re-download, re-extract, and re-invoke vision models on every follow-up question. This post builds a multi-tiered cache on Amazon.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:38:31.580Z"
+    },
+    {
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+      "source": "GitHub Blog",
+      "source_domain": "blog.github.com",
+      "source_category": "company",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:54:29.000Z",
+      "metaDescription": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Inde",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.2688687692850606,
+      "crawledAt": "2026-12-07T21:35:51.445Z",
+      "id": "eyh4cq",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9042951464653015,
+          "index": 1,
+          "word": "Co",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8654773831367493,
+          "index": 3,
+          "word": "##lot",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9609201550483704,
+          "index": 4,
+          "word": "Fusion",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. It ranked first on the Artificial Analysis Coding Agent Inde.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:38:53.017Z"
+    },
+    {
+      "title": "Unify multi-service authentication for AI agents with AgentCore Gateway",
+      "url": "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:54:18.000Z",
+      "metaDescription": "If you build AI agents that reach multiple backend services, you juggle a different credential for each one. Amazon Bedrock AgentCore Gateway unifies them behind a single MCP endpoint using three outb",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.9879521074923713,
+      "crawledAt": "2026-12-07T21:36:02.487Z",
+      "id": "szy3cu",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9726128578186035,
+          "index": 9,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Amazon Bedrock AgentCore Gateway unifies a single MCP endpoint using three outbodies. If you build AI agents that reach multiple backend services, you juggle a different credential for each one.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:39:03.860Z"
+    },
+    {
+      "title": "Building a New Kind of RAG System With No Search Step",
+      "url": "https://levelup.gitconnected.com/building-a-new-kind-of-rag-system-with-no-search-step-44c98908a609?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:33:13.000Z",
+      "metaDescription": "A small model learns the documents, and the big one asks it\nContinue reading on Level Up Coding »",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.28682891456665793,
+      "crawledAt": "2026-12-07T21:36:14.221Z",
+      "id": "k9f5ks",
+      "entities": [],
+      "summary": " A small model learns the documents, and the big one asks it to read on Level Up Coding. A small models learns the Documents, and then asks it, and it asks it. A smallmodel learns theDocuments, and a big one questions it, the big",
+      "language": "en",
+      "processed_at": "2026-12-07T21:39:29.989Z"
+    },
+    {
+      "title": "All AI Concepts in One: From Zero to Transformers and LLMs",
+      "url": "https://levelup.gitconnected.com/all-ai-concepts-in-one-from-zero-to-transformers-and-llms-eb947e7d44e1?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:32:33.000Z",
+      "metaDescription": "A plain-language guide to machine learning, neural networks, transformers, LLMs, RAG, and AI agents, with code, tables, and real examples\nContinue reading on Level Up Coding »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.3457154532314636,
+      "crawledAt": "2026-12-07T21:36:14.481Z",
+      "id": "p42fxu",
+      "entities": [],
+      "summary": " Level Up Coding is a plain-language guide to machine learning, neural networks, transformers, transformer, LLMs, RAG, and AI agents.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:39:49.467Z"
+    },
+    {
+      "title": "Encoding vs Encryption vs Hashing: What Each One Actually Protects",
+      "url": "https://levelup.gitconnected.com/encoding-vs-encryption-vs-hashing-what-each-one-actually-protects-ae3978285a79?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:32:17.000Z",
+      "metaDescription": "They sound alike and get mixed up constantly. One changes the format, one hides the data, and one proves it hasn’t changed. With Python…\nContinue reading on Level Up Coding »",
+      "category": "safety-ethics",
+      "difficulty": 3,
+      "confidence": 0.6254261960795356,
+      "crawledAt": "2026-12-07T21:36:14.578Z",
+      "id": "ln28gf",
+      "entities": [],
+      "summary": " One changes the format, one hides the data, and one hides it, and another hides it. With Python, you can find out what to do with the data.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:39:59.223Z"
+    },
+    {
+      "title": "Rubatone: A Piano Fingering Trainer Played on Your Keyboard",
+      "url": "https://levelup.gitconnected.com/rubatone-a-piano-fingering-trainer-played-on-your-keyboard-7b0e5a6ec1f6?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:32:04.000Z",
+      "metaDescription": "",
+      "category": "tutorial-guide",
+      "difficulty": 3,
+      "confidence": 0.9019904660995629,
+      "crawledAt": "2026-12-07T21:36:14.618Z",
+      "id": "dur8ag",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:39:59.283Z"
+    },
+    {
+      "title": "I Built an MCP Server in Go and Learned Why AI Tools Need Boundaries",
+      "url": "https://levelup.gitconnected.com/i-built-an-mcp-server-in-go-and-learned-why-ai-tools-need-boundaries-b47da29bb1c3?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:31:52.000Z",
+      "metaDescription": "Giving an AI assistant access to backend services seemed straightforward, until I realized that exposing a tool also meant exposing a new…\nContinue reading on Level Up Coding »",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.2543192793776149,
+      "crawledAt": "2026-12-07T21:36:14.699Z",
+      "id": "sql09y",
+      "entities": [],
+      "summary": " AI assistant access to backend services seemed straightforward, until I realized that exposing a tool also meant exposing a new reading.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:40:06.984Z"
+    },
+    {
+      "title": "What to Modernise, Retain or Retire in the Age of AI",
+      "url": "https://levelup.gitconnected.com/what-to-modernise-retain-or-retire-in-the-age-of-ai-228bd1fb927a?source=rss----5517fd7b58a6---4",
+      "source": "Level Up Coding",
+      "source_domain": "levelup.gitconnected.com",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:31:23.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.3891905965895914,
+      "crawledAt": "2026-12-07T21:36:14.805Z",
+      "id": "zf31x3",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9530180096626282,
+          "index": 14,
+          "word": "Age",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9939526319503784,
+          "index": 15,
+          "word": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9914722442626953,
+          "index": 16,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:40:16.210Z"
+    },
+    {
+      "title": "Phoenix AWS Quick User Group gets hands-on with agentic AI",
+      "url": "https://aws.amazon.com/blogs/machine-learning/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:25:10.000Z",
+      "metaDescription": "The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick, worked through the ",
+      "category": "ai-agents",
+      "difficulty": 7,
+      "confidence": 0.853766784991562,
+      "crawledAt": "2026-12-07T21:36:02.675Z",
+      "id": "47f3e3",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9992851614952087,
+          "index": 1,
+          "word": "Phoenix",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9989991188049316,
+          "index": 2,
+          "word": "A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9990100264549255,
+          "index": 3,
+          "word": "##WS",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9982966780662537,
+          "index": 4,
+          "word": "Quick",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9990894794464111,
+          "index": 5,
+          "word": "Use",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9989430904388428,
+          "index": 6,
+          "word": "##r",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9984131455421448,
+          "index": 7,
+          "word": "Group",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The Phoenix Area AWS Quick User Group met at the Amazon PHX12 office in Tempe, Arizona for a live, hands-on workshop. Attendees built agents, schedules, and workflows in AWS Quick.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:40:37.281Z"
+    },
+    {
+      "title": "Enforce content safety with guardrails with Policy in Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/enforce-content-safety-with-guardrails-with-policy-in-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:22:10.000Z",
+      "metaDescription": "Learn how to enforce content safety on an agent and a tool behind an Amazon Bedrock AgentCore Gateway. With Policy in AgentCore and native Amazon Bedrock Guardrails, you evaluate requests and tool out",
+      "category": "safety-ethics",
+      "difficulty": 4,
+      "confidence": 0.9813690455550385,
+      "crawledAt": "2026-12-07T21:36:02.953Z",
+      "id": "8p96ba",
+      "entities": [
+        {
+          "entity": "B-LOC",
+          "score": 0.8682605624198914,
+          "index": 12,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Policy in AgentCore and native Amazon Bedrock Guardrails evaluate requests and tool out. With Policy in agentCore andnative Amazon BedRock Guardrail, you evaluate requests.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:41:09.637Z"
+    },
+    {
+      "title": "Best practices for reducing image summarization costs with prompt engineering strategies",
+      "url": "https://aws.amazon.com/blogs/machine-learning/best-practices-for-reducing-image-summarization-costs-with-prompt-engineering-strategies/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:20:50.000Z",
+      "metaDescription": "These prompt engineering strategies reduced image summarization inference costs while improving quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning. The post also",
+      "category": "safety-ethics",
+      "difficulty": 3,
+      "confidence": 0.30802732892430984,
+      "crawledAt": "2026-12-07T21:36:03.035Z",
+      "id": "wgx4hs",
+      "entities": [],
+      "summary": " The post also reduces image summarization costs and improves quality. The post will also improve quality: task decomposition, anti-fabrication guardrails, and tier-specific prompt tuning.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:41:19.698Z"
+    },
+    {
+      "title": "Governed AI at scale: How CNX built Dwight on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:20:15.000Z",
+      "metaDescription": "CNX Resources built governed enterprise AI on Amazon Bedrock with AWS Partner Pariveda. Its first workload, an assistant called Dwight, answers plain-language questions across 76 TB of documents and a",
+      "category": "infrastructure",
+      "difficulty": 6,
+      "confidence": 0.27812456908873767,
+      "crawledAt": "2026-12-07T21:36:03.123Z",
+      "id": "m8mv8",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.993948221206665,
+          "index": 9,
+          "word": "C",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9878548979759216,
+          "index": 10,
+          "word": "##N",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9857196807861328,
+          "index": 11,
+          "word": "##X",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-LOC",
+          "score": 0.9892445206642151,
+          "index": 15,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-LOC",
+          "score": 0.9953250885009766,
+          "index": 16,
+          "word": "Bed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-LOC",
+          "score": 0.9929001927375793,
+          "index": 17,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " CNX has built a new enterprise AI system for its first time. The company is working with Amazon to develop a new system for the company.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:41:29.372Z"
+    },
+    {
+      "title": "Governed AI access to file data with Nasuni and Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-access-to-file-data-with-nasuni-and-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:16:39.000Z",
+      "metaDescription": "Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers that en",
+      "category": "ai-agents",
+      "difficulty": 5,
+      "confidence": 0.9773018717838786,
+      "crawledAt": "2026-12-07T21:36:03.313Z",
+      "id": "2ona5",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8775538802146912,
+          "index": 4,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9727033376693726,
+          "index": 15,
+          "word": "Bed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9635837078094482,
+          "index": 16,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8095337152481079,
+          "index": 17,
+          "word": "Agent",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Nasuni built AI Activate to give AI agents governed, permission-aware access to petabytes of enterprise file data. It uses Amazon Bedrock AgentCore to host Model Context Protocol (MCP) servers.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:41:56.169Z"
+    },
+    {
+      "title": "Agentic OS: How AWS Quick runs and coordinates agents",
+      "url": "https://aws.amazon.com/blogs/machine-learning/agentic-os-how-aws-quick-runs-and-coordinates-agents/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:13:29.000Z",
+      "metaDescription": "AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, append-only event-log sessions that keep long-running agents alive, crash-tolerant, and coord",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.8480413965554383,
+      "crawledAt": "2026-12-07T21:36:03.507Z",
+      "id": "qyn8",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9957938194274902,
+          "index": 6,
+          "word": "A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9927449822425842,
+          "index": 7,
+          "word": "##WS",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9950800538063049,
+          "index": 8,
+          "word": "Quick",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " AWS Quick runs its agents on an agentic OS: a deterministic coordinator over isolated workers and durable, durable, append-only event-log sessions.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:42:20.889Z"
+    },
+    {
+      "title": "Build a governed generative AI inference solution on Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/build-a-governed-generative-ai-inference-solution-on-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:10:22.000Z",
+      "metaDescription": "Platform and IT teams rolling out Claude, OpenAI, and open-weight models on Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed i",
+      "category": "creative-ai",
+      "difficulty": 6,
+      "confidence": 0.3687194013997074,
+      "crawledAt": "2026-12-07T21:36:03.686Z",
+      "id": "l80xb",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.90110844373703,
+          "index": 7,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-LOC",
+          "score": 0.8849471807479858,
+          "index": 12,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-LOC",
+          "score": 0.9682870507240295,
+          "index": 13,
+          "word": "Bed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-LOC",
+          "score": 0.931499719619751,
+          "index": 14,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Amazon Bedrock rebuild sign-in, model and Region policy, and usage tracking for every client. This post deploys a governed i.i.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:42:44.982Z"
+    },
+    {
+      "title": "How Telia scales team-owned AI agents on Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-telia-scales-team-owned-ai-agents-on-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:04:49.000Z",
+      "metaDescription": "Fewer than half of enterprise AI pilots reach production. Telia Play took the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer, with identity ver",
+      "category": "ai-agents",
+      "difficulty": 6,
+      "confidence": 0.7550871798072206,
+      "crawledAt": "2026-12-07T21:36:03.872Z",
+      "id": "qkklij",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9951282143592834,
+          "index": 2,
+          "word": "Tel",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9834689497947693,
+          "index": 3,
+          "word": "##ia",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9222801327705383,
+          "index": 13,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.886498749256134,
+          "index": 14,
+          "word": "Agent",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8253993988037109,
+          "index": 16,
+          "word": "##ore",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Telia Play takes the opposite route: each team builds and owns the agent for its domain, behind a shared orchestration layer.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:43:06.048Z"
+    },
+    {
+      "title": "How Carbon Arc builds data pipelines in hours with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-carbon-arc-builds-data-pipelines-in-hours-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:03:32.000Z",
+      "metaDescription": "Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code into a single automated run of about two and a half h",
+      "category": "developer-tool",
+      "difficulty": 5,
+      "confidence": 0.47988215380369853,
+      "crawledAt": "2026-12-07T21:36:03.965Z",
+      "id": "mit575",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9983740448951721,
+          "index": 2,
+          "word": "Carbon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9988582730293274,
+          "index": 3,
+          "word": "Arc",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8070558905601501,
+          "index": 12,
+          "word": "Bed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9084938764572144,
+          "index": 13,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Carbon Arc, a data-infrastructure startup, used Amazon Bedrock AgentCore to turn pipeline onboarding from a median of 59 days of hand-written code.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:43:17.314Z"
+    },
+    {
+      "title": "Cross-agent semantic memory with Amazon Bedrock AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/cross-agent-semantic-memory-with-amazon-bedrock-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T16:01:53.000Z",
+      "metaDescription": "Learn how to architect cross-agent semantic memory with Amazon Bedrock AgentCore so your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync cod",
+      "category": "developer-tool",
+      "difficulty": 6,
+      "confidence": 0.7216378572778176,
+      "crawledAt": "2026-12-07T21:36:04.042Z",
+      "id": "49zapu",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9844667911529541,
+          "index": 7,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9941570162773132,
+          "index": 8,
+          "word": "Bed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.995317816734314,
+          "index": 9,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9811378121376038,
+          "index": 10,
+          "word": "Agent",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9347933530807495,
+          "index": 11,
+          "word": "##C",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8536770343780518,
+          "index": 12,
+          "word": "##ore",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Amazon Bedrock AgentCore lets your Sales, Support, and Recommendations agents share one continuously learning memory store without custom sync cod cod.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:43:26.177Z"
+    },
+    {
+      "title": "Amazon’s Ergo Isn’t the Smartest Model. That’s the Point.",
+      "url": "https://pub.towardsai.net/amazons-ergo-isn-t-the-smartest-model-that-s-the-point-5747e60477c8?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T16:01:03.000Z",
+      "metaDescription": "Ergo is cheaper per token, but one independent test found it took twice as long. The real AI scoreboard is cost per finished job.\nContinue reading on Towards AI »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.4455449331968383,
+      "crawledAt": "2026-12-07T21:36:08.867Z",
+      "id": "oxn0fo",
+      "entities": [],
+      "summary": " The real AI scoreboard is cost per finished job. Ergo is cheaper per token, but one independent test found it took twice as long.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:43:35.282Z"
+    },
+    {
+      "title": "The NSA Steps In, as US Govt Grasps Seriousness of AI",
+      "url": "https://www.youtube.com/watch?v=S402tNrNeg4",
+      "source": "AI Explained",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T15:40:40.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.556921641264303,
+      "crawledAt": "2026-12-07T21:36:23.047Z",
+      "id": "gd35xy",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9965035915374756,
+          "index": 2,
+          "word": "NSA",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.9022477269172668,
+          "index": 7,
+          "word": "US",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:43:35.347Z"
+    },
+    {
+      "title": "2027 Lucid Gravity GT-S first drive: another 1,000 hp electric SUV",
+      "url": "https://arstechnica.com/cars/2026/12/2027-lucid-gravity-gt-s-first-drive-another-1000-hp-electric-suv/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T15:15:45.000Z",
+      "metaDescription": "The new GT-S is more performance-focused than the Grand Touring.",
+      "category": "model-release",
+      "difficulty": 7,
+      "confidence": 0.8531285456035181,
+      "crawledAt": "2026-12-07T21:35:50.328Z",
+      "id": "4l03de",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9471230506896973,
+          "index": 3,
+          "word": "Luc",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9710922837257385,
+          "index": 4,
+          "word": "##id",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9943084716796875,
+          "index": 5,
+          "word": "G",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9830939173698425,
+          "index": 7,
+          "word": "##vity",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9865245223045349,
+          "index": 8,
+          "word": "GT",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9607164859771729,
+          "index": 9,
+          "word": "-",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9962234497070312,
+          "index": 10,
+          "word": "S",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The new GT-S is more performance-focused than the Grand Touring. The new G-S will be more focused on performance- focused than the new Grand Toured.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:43:45.096Z"
+    },
+    {
+      "title": "Measuring and Reducing Catastrophic Forgetting When You Fine-Tune a Small LLM",
+      "url": "https://machinelearningmastery.com/measuring-and-reducing-catastrophic-forgetting-when-you-fine-tune-a-small-llm/",
+      "source": "Machine Learning Mastery",
+      "source_domain": "machinelearningmastery.com",
+      "source_category": "tutorial",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T15:15:00.000Z",
+      "metaDescription": "In this article, you will learn how to measure catastrophic forgetting when fine-tuning a small language model, and how to compare practical strategies for reducing...",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.42032622757878196,
+      "crawledAt": "2026-12-07T21:35:58.654Z",
+      "id": "1e5k8",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.984144389629364,
+          "index": 8,
+          "word": "Cat",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9210224747657776,
+          "index": 9,
+          "word": "##ast",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8054761290550232,
+          "index": 10,
+          "word": "##rop",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Learn how to measure catastrophic forgetting when fine-tuning a small language model, and how to compare practical strategies for reducing.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:43:51.973Z"
+    },
+    {
+      "title": "A love letter to arcades: How I helped make Arcade Dreams",
+      "url": "https://arstechnica.com/gaming/2026/12/how-i-helped-make-a-documentary-about-the-history-of-arcades/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T14:37:31.000Z",
+      "metaDescription": "Arcade Dreams explores arcade history, from early mechanical amusements to modern games.",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.4504648708534583,
+      "crawledAt": "2026-12-07T21:35:50.387Z",
+      "id": "loj34x",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9904844760894775,
+          "index": 12,
+          "word": "Arcade",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9952921271324158,
+          "index": 13,
+          "word": "Dreams",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Arcade Dreams explores arcade history, from early mechanical amusements to modern games. Arcade Dreams is a look at arcade history.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:44:09.907Z"
+    },
+    {
+      "title": "10 AI Music Generators That Can Turn Simple Ideas Into Complete Songs",
+      "url": "https://ai.plainenglish.io/10-ai-music-generators-that-can-turn-simple-ideas-into-complete-songs-d0938b48d72d?source=rss----78d064101951---4",
+      "source": "AI in Plain English",
+      "source_domain": "ai.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T14:11:04.000Z",
+      "metaDescription": "Explore how AI creates melodies, vocals, instrumentals, and entire musical compositions.\nContinue reading on Artificial Intelligence in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.6990649394961332,
+      "crawledAt": "2026-12-07T21:36:13.604Z",
+      "id": "hub4br",
+      "entities": [],
+      "summary": "Explore how AI creates melodies, vocals, instrumentals, and entire musical compositions. Explore how AI create melodies, songs, and instruments.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:44:27.452Z"
+    },
+    {
+      "title": "Import AI 484: Semi-autonomous AI research; Google’s cell LLM; and a love letter for an AI",
+      "url": "https://jack-clark.net/2026/12/07/import-ai-484-semi-autonomous-ai-research-googles-cell-llm-and-a-love-letter-for-an-ai/",
+      "source": "Import AI",
+      "source_domain": "jack-clark.net",
+      "source_category": "newsletter",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T14:02:45.000Z",
+      "metaDescription": "Welcome to Import AI, a newsletter about AI research. Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever so my wee",
+      "category": "creative-ai",
+      "difficulty": 7,
+      "confidence": 0.34000733922348797,
+      "crawledAt": "2026-12-07T21:36:28.993Z",
+      "id": "mcvr06",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8175065517425537,
+          "index": 4,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.9978427886962891,
+          "index": 14,
+          "word": "Google",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.850716233253479,
+          "index": 18,
+          "word": "LL",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9837950468063354,
+          "index": 27,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Import AI runs on arXiv, cappuccinos, and feedback from readers. A shorter issue than usual this week because one of my kids has a fever.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:44:37.273Z"
+    },
+    {
+      "title": "When an AI Agent Can Approve Your Pull Request, the Policy File Is Your Most Privileged Code",
+      "url": "https://pub.towardsai.net/when-an-ai-agent-can-approve-your-pull-request-the-policy-file-is-your-most-privileged-code-8cd351737093?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T14:01:05.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9932480345252181,
+      "crawledAt": "2026-12-07T21:36:08.992Z",
+      "id": "6k6ccl",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:44:37.347Z"
+    },
+    {
+      "title": "pip vs. Poetry vs. uv, Tested: uv Wins Cached Installs at 6.89 Seconds",
+      "url": "https://towardsdatascience.com/pip-vs-poetry-vs-uv-tested-uv-wins-cached-installs-at-689-seconds/",
+      "source": "Towards Data Science",
+      "source_domain": "towardsdatascience.com",
+      "source_category": "tutorial",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T14:00:00.000Z",
+      "metaDescription": "Five runs on Windows 11 with Python 3.12 timed cold installs, cached installs, and lockfile syncs for a NumPy, Pandas, and JupyterLab project.\nThe post pip vs. Poetry vs. uv, Tested: uv Wins Cached In",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.27703262859776323,
+      "crawledAt": "2026-12-07T21:35:55.296Z",
+      "id": "unvgc6",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.8043820858001709,
+          "index": 18,
+          "word": "C",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Five runs on Windows 11 with Python 3.12 timed cold installs, cached installs, and lockfile syncs.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:44:47.154Z"
+    },
+    {
+      "title": "Python Gets a ?? Operator and Other Python News for December 2026",
+      "url": "https://realpython.com/python-news-december-2026/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T14:00:00.000Z",
+      "metaDescription": "Welcome to the final Python news roundup of 2026! If you’ve ever wished Python had a cleaner way to fall back on a default when a value is None, then this month brings good news: on November 24, the S",
+      "category": "industry-news",
+      "difficulty": 3,
+      "confidence": 0.3142640541697672,
+      "crawledAt": "2026-12-07T21:36:41.043Z",
+      "id": "xfy3rr",
+      "entities": [],
+      "summary": "On November 24, the S.S. is the final Python news roundup of 2026. The S. S. has a cleaner way to fall back on a default when a value is None.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:45:08.707Z"
+    },
+    {
+      "title": "Orange's Agent Stack: Trusted Foundations, Evals, and Governance | Interrupt London",
+      "url": "https://www.youtube.com/watch?v=eCgau90RSq0",
+      "source": "LangChain",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T13:59:03.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.37958498958661446,
+      "crawledAt": "2026-12-07T21:36:23.543Z",
+      "id": "q1byar",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9719732403755188,
+          "index": 1,
+          "word": "Orange",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:45:08.781Z"
+    },
+    {
+      "title": "The Download: OpenAI’s chief scientist has an AI slowdown plan",
+      "url": "https://www.technologyreview.com/2026/12/07/1151275/the-download-openai-chief-scientist-ai-slowdown/",
+      "source": "MIT Technology Review",
+      "source_domain": "technologyreview.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T13:10:00.000Z",
+      "metaDescription": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. OpenAI’s chief scientist: “We must establish a stopping point”",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.2884275647792677,
+      "crawledAt": "2026-12-07T21:35:53.554Z",
+      "id": "a5zb6v",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9983239769935608,
+          "index": 5,
+          "word": "Open",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9962745904922485,
+          "index": 6,
+          "word": "##A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.989945650100708,
+          "index": 7,
+          "word": "##I",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9916976094245911,
+          "index": 14,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The Download is a daily dose of what's going on in the world of technology. Use the weekly Newsquiz to test your knowledge of stories you saw on The Download.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:45:30.292Z"
+    },
+    {
+      "title": "AI Maturity Should Measure What AI Does to Us",
+      "url": "https://pub.towardsai.net/ai-maturity-should-measure-what-ai-does-to-us-5c0c41eb9b08?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T13:01:04.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.5892864635591094,
+      "crawledAt": "2026-12-07T21:36:09.026Z",
+      "id": "mi6l72",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:45:30.351Z"
+    },
+    {
+      "title": "It's been a long wait, but here's the Beyond the Spider-Verse trailer",
+      "url": "https://arstechnica.com/culture/2026/12/its-been-a-long-wait-but-heres-the-beyond-the-spider-verse-trailer/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T12:18:49.000Z",
+      "metaDescription": "“You always gotta make a choice, Miles, or the choice will make you.”",
+      "category": "model-release",
+      "difficulty": 6,
+      "confidence": 0.25144354293847754,
+      "crawledAt": "2026-12-07T21:35:50.590Z",
+      "id": "m2hlrs",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9811471700668335,
+          "index": 14,
+          "word": "Beyond",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9882746934890747,
+          "index": 15,
+          "word": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.986730694770813,
+          "index": 16,
+          "word": "Spider",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.966742217540741,
+          "index": 17,
+          "word": "-",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9844173789024353,
+          "index": 18,
+          "word": "V",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9818185567855835,
+          "index": 19,
+          "word": "##erse",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " “You always gotta make a choice, Miles, or the choice will make you’s’. ‘You always must make a decision, Miles’ says Miles.’",
+      "language": "en",
+      "processed_at": "2026-12-07T21:45:54.696Z"
+    },
+    {
+      "title": "MCP Is Eating Your Context Window: A Hands-On Look at Code Mode",
+      "url": "https://www.analyticsvidhya.com/blog/2026/12/mcp-code-mode-context-window/",
+      "source": "Analytics Vidhya",
+      "source_domain": "analyticsvidhya.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T12:18:00.000Z",
+      "metaDescription": "Connecting an AI agent to MCP tools is straightforward, but tool definitions can consume a surprising amount of context. Cloudflare estimates that exposing its API as individual MCP tools would requir",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.3202408003929218,
+      "crawledAt": "2026-12-07T21:36:39.984Z",
+      "id": "1uzoc2",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9210809469223022,
+          "index": 1,
+          "word": "MC",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Cloudflare estimates that exposing its API as individual MCP tools would requir its API. Connecting an AI agent to MCP is straightforward, but tool definitions can consume a surprising amount of context.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:46:05.842Z"
+    },
+    {
+      "title": "Graph Memory for Coding Agents, Explained With a Claude Code Plugin",
+      "url": "https://towardsdatascience.com/graph-memory-for-coding-agents-explained-with-a-claude-code-plugin/",
+      "source": "Towards Data Science",
+      "source_domain": "towardsdatascience.com",
+      "source_category": "tutorial",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T12:00:00.000Z",
+      "metaDescription": "Hooks push file- and command-specific knowledge into context, a Haiku judge retires stale items.\nThe post Graph Memory for Coding Agents, Explained With a Claude Code Plugin appeared first on Towards ",
+      "category": "infrastructure",
+      "difficulty": 5,
+      "confidence": 0.4461044521137759,
+      "crawledAt": "2026-12-07T21:35:55.385Z",
+      "id": "fmmd3o",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9226364493370056,
+          "index": 15,
+          "word": "Claude",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8660116195678711,
+          "index": 16,
+          "word": "Code",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.893627941608429,
+          "index": 17,
+          "word": "P",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "The post Graph Memory for Coding Agents, Explained With a Claude Code Plugin appeared first on Towards Towards Towards The Future.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:46:15.139Z"
+    },
+    {
+      "title": "Quiz: Get Started With Meta Muse in Python: Spark and Glimmer",
+      "url": "https://realpython.com/quizzes/meta-muse-python/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T12:00:00.000Z",
+      "metaDescription": "In this quiz, you’ll test your understanding of\nGet Started With Meta Muse in Python: Spark and Glimmer.\nBy working through this quiz, you’ll revisit how reasoning affects the cost\nand speed of Muse S",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.4934550753509536,
+      "crawledAt": "2026-12-07T21:36:41.144Z",
+      "id": "axs1b2",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9178917407989502,
+          "index": 14,
+          "word": "Spa",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9156219959259033,
+          "index": 15,
+          "word": "##rk",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Get Started With Meta Muse in Python: Spark: Spark and Glimmer. In this quiz, you’ll test your understanding of the cost and speed of Muse S.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:46:24.926Z"
+    },
+    {
+      "title": "Thoughts Are Soft, Fuzzy Legos — Paul Lessard",
+      "url": "https://www.youtube.com/shorts/SmqupF28MIk",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T11:35:30.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.6446326411538547,
+      "crawledAt": "2026-12-07T21:36:21.206Z",
+      "id": "qyeszm",
+      "entities": [
+        {
+          "entity": "B-PER",
+          "score": 0.802869439125061,
+          "index": 6,
+          "word": "Fu",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-PER",
+          "score": 0.9996995329856873,
+          "index": 11,
+          "word": "Paul",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9992895126342773,
+          "index": 12,
+          "word": "Less",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:46:35.166Z"
+    },
+    {
+      "title": "Turing Saw Both Roads to AI — Math Is Ground Zero | Jeremy Avigad #Shorts",
+      "url": "https://www.youtube.com/shorts/k22vOVX8fBE",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T10:36:24.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 6,
+      "confidence": 0.335004686935819,
+      "crawledAt": "2026-12-07T21:36:21.251Z",
+      "id": "pvp9ym",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9302317500114441,
+          "index": 7,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9535475373268127,
+          "index": 10,
+          "word": "Is",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.974481999874115,
+          "index": 11,
+          "word": "Ground",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9912493824958801,
+          "index": 12,
+          "word": "Zero",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-PER",
+          "score": 0.999553382396698,
+          "index": 14,
+          "word": "Jeremy",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9993708729743958,
+          "index": 15,
+          "word": "A",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:46:54.250Z"
+    },
+    {
+      "title": "Symbolic vs Neural AI: Best of Both Worlds | Jeremy Avigad",
+      "url": "https://www.youtube.com/shorts/wn4Sy7CUe7s",
+      "source": "Machine Learning Street Talk",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T09:08:01.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 8,
+      "confidence": 0.8785378707282164,
+      "crawledAt": "2026-12-07T21:36:21.294Z",
+      "id": "5olz8z",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8922021389007568,
+          "index": 10,
+          "word": "Best",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9765209555625916,
+          "index": 11,
+          "word": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9922131896018982,
+          "index": 12,
+          "word": "Both",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9982597827911377,
+          "index": 13,
+          "word": "Worlds",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-PER",
+          "score": 0.9997395277023315,
+          "index": 15,
+          "word": "Jeremy",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9995601773262024,
+          "index": 16,
+          "word": "A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.8881401419639587,
+          "index": 17,
+          "word": "##vi",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion seeking help or recommendations on AI-related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:46:54.348Z"
+    },
+    {
+      "title": "Claude’s New AI Breakthrough Is A Warning For Us All",
+      "url": "https://ai.plainenglish.io/claudes-new-ai-breakthrough-is-a-warning-for-us-all-eabb7bafa4bd?source=rss----78d064101951---4",
+      "source": "AI in Plain English",
+      "source_domain": "ai.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T09:05:44.000Z",
+      "metaDescription": "The attack is still galactic in scale, yet cryptographers are uneasy. Here is what cracked in NIST’s new standards and how hybrid…\nContinue reading on Artificial Intelligence in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.9362457301009164,
+      "crawledAt": "2026-12-07T21:36:13.691Z",
+      "id": "hhp08e",
+      "entities": [
+        {
+          "entity": "B-PER",
+          "score": 0.9972218871116638,
+          "index": 1,
+          "word": "Claude",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8052151799201965,
+          "index": 5,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The attack is still galactic in scale, but the attack is not yet complete. Here is what NIST's new standards are about.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:47:02.218Z"
+    },
+    {
+      "title": "Hypervelocity Engineering: Stop Vibe-Coding Your Cloud Infrastructure",
+      "url": "https://python.plainenglish.io/hypervelocity-engineering-stop-vibe-coding-your-cloud-infrastructure-7e983f9c5bc8?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T08:52:42.000Z",
+      "metaDescription": "",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.8085186534517598,
+      "crawledAt": "2026-12-07T21:36:16.120Z",
+      "id": "ygisj6",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:47:10.116Z"
+    },
+    {
+      "title": "How I Turn One $100 AI Agent Into a $1,000/Month Automation Service",
+      "url": "https://python.plainenglish.io/how-i-turn-one-100-ai-agent-into-a-1-000-month-automation-service-4c6422ada985?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T08:47:20.000Z",
+      "metaDescription": "The prototype is the cheap part. The business begins when someone has to keep it working on an ordinary Tuesday.\nContinue reading on Python in Plain English »",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9788138243374573,
+      "crawledAt": "2026-12-07T21:36:16.201Z",
+      "id": "v9drvd",
+      "entities": [],
+      "summary": " The business begins when someone has to keep it working on an ordinary Tuesday. The prototype is the cheap part. The business starts when someone had to keep the business working.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:47:19.965Z"
+    },
+    {
+      "title": "I Spent Months Learning AI. These 8 Skills Made the Biggest Difference",
+      "url": "https://python.plainenglish.io/i-spent-months-learning-ai-these-8-skills-made-the-biggest-difference-ff9134fc4b30?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-07T08:40:58.000Z",
+      "metaDescription": "Not every AI skill deserves your time. These are the eight skills I wish I had focused on earlier.\nContinue reading on Python in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.3329743419413726,
+      "crawledAt": "2026-12-07T21:36:16.355Z",
+      "id": "jajnv4",
+      "entities": [],
+      "summary": " Not every AI skill deserves your time. These are the eight skills I wish I had focused on earlier. Read on Python in Plain English.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:47:39.254Z"
+    },
+    {
+      "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
+      "url": "https://arxiv.org/abs/2612.06323",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06323v1 Announce Type: new \nAbstract: Alignment between a user and a personalized assistant is not a static achievement. Circumstances evolve, and users typically communicate these shifts t",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.2631018693532609,
+      "crawledAt": "2026-12-07T21:36:32.793Z",
+      "id": "ihkmv8",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.8524107336997986,
+          "index": 4,
+          "word": "LL",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9022320508956909,
+          "index": 10,
+          "word": "I",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Users typically communicate shifts t t t. arXiv:2612. arxiv: 2612.06323v1 Announce Type: new.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:47:50.142Z"
+    },
+    {
+      "title": "SWO: Structured Workflow Optimization for Self-Improving AI Agents",
+      "url": "https://arxiv.org/abs/2612.06334",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06334v1 Announce Type: new \nAbstract: Reliable deployment of AI agents still requires substantial human effort to inspect failures, identify root causes, modify the appropriate workflow com",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9821345844573813,
+      "crawledAt": "2026-12-07T21:36:33.003Z",
+      "id": "orubex",
+      "entities": [],
+      "summary": "ArXiv:2612.06334v1 Announce Type: New.0634v1.0633v1.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:48:12.198Z"
+    },
+    {
+      "title": "OwnPI: Your Own Principal Investigator",
+      "url": "https://arxiv.org/abs/2612.06341",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06341v1 Announce Type: new \nAbstract: AI research agents increasingly support tasks across the scientific process, yet coordinating these tasks into a sustained research workflow remains ch",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.41550792568380285,
+      "crawledAt": "2026-12-07T21:36:33.085Z",
+      "id": "oyncep",
+      "entities": [],
+      "summary": "The new technology is being developed to help scientists with their research. The new technology will allow scientists to work on their own.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:48:20.839Z"
+    },
+    {
+      "title": "From Confidence to Reliability: Error-Controlled Online LLM Judging with Adaptive JEV Cascades",
+      "url": "https://arxiv.org/abs/2612.06384",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06384v1 Announce Type: new \nAbstract: Large language models (LLMs) are widely used as judges, yet controlling their error rates in online settings remains challenging. Existing selective ju",
+      "category": "safety-ethics",
+      "difficulty": 3,
+      "confidence": 0.37873185690382294,
+      "crawledAt": "2026-12-07T21:36:33.622Z",
+      "id": "bfapnl",
+      "entities": [],
+      "summary": " The new language models are widely used as judges, but controlling their error rates in online settings remains challenging. Existing selective ju ju.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:49:00.715Z"
+    },
+    {
+      "title": "HARNESS-SHIFT: Evidence-Guided Self-Modification of Agent Harnesses Under Workflow Shift",
+      "url": "https://arxiv.org/abs/2612.06385",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06385v1 Announce Type: new \nAbstract: In self-evolving agents, edits to the scaffolding around a large language model (LLM) can pass the same regression tests yet yield different decisions ",
+      "category": "research-paper",
+      "difficulty": 3,
+      "confidence": 0.4223480584754602,
+      "crawledAt": "2026-12-07T21:36:33.731Z",
+      "id": "1cjyxb",
+      "entities": [],
+      "summary": " The new language model is based on a large language model. The language model can be used to create a new language.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:49:08.173Z"
+    },
+    {
+      "title": "Exploiting Learned Routing Patterns for Efficient Mixture-of-Experts Inference",
+      "url": "https://arxiv.org/abs/2612.06435",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06435v1 Announce Type: new \nAbstract: Mixture-of-Experts (MoE) models activate only a few experts per token, but their learned routers send far more tokens to some experts than to others. U",
+      "category": "safety-ethics",
+      "difficulty": 5,
+      "confidence": 0.34524965130464524,
+      "crawledAt": "2026-12-07T21:36:33.954Z",
+      "id": "cbo6k",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.90628582239151,
+          "index": 20,
+          "word": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8538987636566162,
+          "index": 22,
+          "word": "Ex",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " U.S. models activate only a few experts per token, but their routers send more to some experts than to others.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:49:22.001Z"
+    },
+    {
+      "title": "Mimicking Human Solving Techniques for the Rubik's Cube",
+      "url": "https://arxiv.org/abs/2612.06477",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06477v1 Announce Type: new \nAbstract: Shortest-path solvers of the Rubik's Cube explore move combinations beyond what a human can reason through during a solve. In this paper, we introduce ",
+      "category": "creative-ai",
+      "difficulty": 7,
+      "confidence": 0.31677905462506106,
+      "crawledAt": "2026-12-07T21:36:34.053Z",
+      "id": "vgbnbg",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.821775496006012,
+          "index": 4,
+          "word": "Sol",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9816532135009766,
+          "index": 11,
+          "word": "R",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9370940923690796,
+          "index": 12,
+          "word": "##ubi",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9048668146133423,
+          "index": 13,
+          "word": "##k",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9340695142745972,
+          "index": 14,
+          "word": "'",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9733414053916931,
+          "index": 15,
+          "word": "s",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9668692350387573,
+          "index": 16,
+          "word": "C",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9261541366577148,
+          "index": 17,
+          "word": "##ube",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " In this paper, we introduce a new type of Rubik's Cube solvers. In this article, we look at the new types of solvers.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:49:31.477Z"
+    },
+    {
+      "title": "What a Model Evaluation Score Hides: Auditable Evidence from a Political-Questionnaire Study of Large Language Models",
+      "url": "https://arxiv.org/abs/2612.06496",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.06496v1 Announce Type: new \nAbstract: Under the EU AI Act, providers of general-purpose AI models with systemic risk must run state-of-the-art evaluations and document their results and lim",
+      "category": "research-paper",
+      "difficulty": 7,
+      "confidence": 0.31152321314063564,
+      "crawledAt": "2026-12-07T21:36:34.281Z",
+      "id": "4boq0n",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.852201521396637,
+          "index": 21,
+          "word": "Language",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9502267241477966,
+          "index": 22,
+          "word": "Models",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Under the EU AI Act, providers of general-purpose AI models must run state-of-the-art evaluations.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:49:48.503Z"
+    },
     {
       "title": "How Can AI Learn Across Devices Without Exposing Their Raw Data?",
       "url": "https://pub.towardsai.net/how-can-ai-learn-across-devices-without-exposing-their-raw-data-277fbbf9fd5c?source=rss----98111c9905da---4",
@@ -287,6 +2782,25 @@
       "summary": " GPU compute exact attention without storing the full attention matrix. How can a GPU compute actual attention without storage the full Attention matrix? How can you use a GPU to create a full attention Matrix?",
       "language": "en",
       "processed_at": "2026-12-07T07:25:17.180Z"
+    },
+    {
+      "title": "Harness Adapters for All, Now!",
+      "url": "https://huggingface.co/blog/harness-adapters-for-all",
+      "source": "Hugging Face Blog",
+      "source_domain": "huggingface.co",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-07T00:00:00.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.6212153873390389,
+      "crawledAt": "2026-12-07T21:35:42.772Z",
+      "id": "lhpp25",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-07T21:49:48.560Z"
     },
     {
       "title": "Claude Code Plan Mode: Review the Plan Before the Code",
@@ -27492,361 +30006,25 @@
       "summary": " The agent's rights to use the agent's code can be limited by the user's code. The code can also be used to create a user-friendly agent.",
       "language": "en",
       "processed_at": "2026-11-23T00:40:52.711Z"
-    },
-    {
-      "title": "Signal Just Called AI Agents an Existential Threat. Encryption Does Not Protect Your Screen.",
-      "url": "https://pub.towardsai.net/signal-just-called-ai-agents-an-existential-threat-encryption-does-not-protect-your-screen-8a3a64a70c5a?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T18:01:03.000Z",
-      "metaDescription": "",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.9848979791907492,
-      "crawledAt": "2026-11-23T00:40:21.410Z",
-      "id": "91znvr",
-      "entities": [],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-23T00:41:05.717Z"
-    },
-    {
-      "title": "5 Wild Things People Are Already Building With Claude Fable 5.2",
-      "url": "https://ai.plainenglish.io/5-wild-things-people-are-already-building-with-claude-fable-5-2-0bda4f91cc19?source=rss----78d064101951---4",
-      "source": "AI in Plain English",
-      "source_domain": "ai.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T17:13:25.000Z",
-      "metaDescription": "Anthropic’s newest flagship model can run unattended for days, coordinate 1,000 subagents, and turn a vague idea into a working system.\nContinue reading on Artificial Intelligence in Plain English »",
-      "category": "infrastructure",
-      "difficulty": 5,
-      "confidence": 0.5533434993763439,
-      "crawledAt": "2026-11-23T00:40:24.496Z",
-      "id": "fwoxdf",
-      "entities": [
-        {
-          "entity": "B-PER",
-          "score": 0.9988632202148438,
-          "index": 9,
-          "word": "Claude",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-PER",
-          "score": 0.9985054135322571,
-          "index": 10,
-          "word": "F",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-PER",
-          "score": 0.9883779883384705,
-          "index": 11,
-          "word": "##able",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " Anthropic’s new flagship model can run unattended for days, coordinate 1,000 subagents, and turn a vague idea into a working system.",
-      "language": "en",
-      "processed_at": "2026-11-23T00:41:19.755Z"
-    },
-    {
-      "title": "5 AI Models That Launched Quietly in November 2026: Pricing, Use Cases and Real Trade-offs",
-      "url": "https://ai.plainenglish.io/5-ai-models-that-launched-quietly-in-november-2026-pricing-use-cases-and-real-trade-offs-8fa38504ec65?source=rss----78d064101951---4",
-      "source": "AI in Plain English",
-      "source_domain": "ai.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T17:13:04.000Z",
-      "metaDescription": "Claude Fable 5.2, Gemini 4 Carbon and Hydrogen, Qwen4-Max, Meta Muse Ember and Mistral Large 4, compared with real prices and real use…\nContinue reading on Artificial Intelligence in Plain English »",
-      "category": "model-release",
-      "difficulty": 4,
-      "confidence": 0.8622316952697816,
-      "crawledAt": "2026-11-23T00:40:24.552Z",
-      "id": "nfbr67",
-      "entities": [],
-      "summary": " Claude Fable, Gemini 4 Carbon and Hydrogen, Qwen4-Max, Meta Muse Ember and Mistral Large.",
-      "language": "en",
-      "processed_at": "2026-11-23T00:41:25.367Z"
-    },
-    {
-      "title": "ElevenLabs Is Building an AI That Remembers Your Meetings and Gets Things Done",
-      "url": "https://ai.plainenglish.io/elevenlabs-is-building-an-ai-that-remembers-your-meetings-and-gets-things-done-4ab904de83fc?source=rss----78d064101951---4",
-      "source": "AI in Plain English",
-      "source_domain": "ai.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T17:12:24.000Z",
-      "metaDescription": "ElevenLabs’ experimental app combines meeting notes, voice dictation, and AI agents, pointing toward a future where workplace…\nContinue reading on Artificial Intelligence in Plain English »",
-      "category": "infrastructure",
-      "difficulty": 3,
-      "confidence": 0.30276589933551856,
-      "crawledAt": "2026-11-23T00:40:24.648Z",
-      "id": "c7lbg8",
-      "entities": [],
-      "summary": " ElevenLabs’ experimental app combines meeting notes, voice dictation, and AI agents. The app was created by ElevenLab’s software company.",
-      "language": "en",
-      "processed_at": "2026-11-23T00:41:36.456Z"
-    },
-    {
-      "title": "Evolved Intelligence: Training Neural Swarm Agents with Neuroevolution in Python",
-      "url": "https://python.plainenglish.io/evolved-intelligence-training-neural-swarm-agents-with-neuroevolution-in-python-0bdc5c120944?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-11-22T17:09:51.000Z",
-      "metaDescription": "So far in this series, we have watched order emerge from hardcoded mathematical rules — from Conway’s local birth/survival logic and…\nContinue reading on Python in Plain English »",
-      "category": "ai-agents",
-      "difficulty": 5,
-      "confidence": 0.42153481054746045,
-      "crawledAt": "2026-11-23T00:40:24.034Z",
-      "id": "1wtlt4",
-      "entities": [],
-      "summary": " So far, we have watched order emerge from hardcoded mathematical rules. So far in this series, we've watched order emerging from hard coded mathematical rules.",
-      "language": "en",
-      "processed_at": "2026-11-23T00:41:49.445Z"
-    },
-    {
-      "title": "Claude Second Brain: Build a Memory That Can Prove What It Knows",
-      "url": "https://pub.towardsai.net/claude-second-brain-build-a-memory-that-can-prove-what-it-knows-2a3f9d2d203a?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T15:01:04.000Z",
-      "metaDescription": "",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.2830537990167148,
-      "crawledAt": "2026-11-22T16:05:44.834Z",
-      "id": "u3g1g2",
-      "entities": [
-        {
-          "entity": "B-PER",
-          "score": 0.9488635659217834,
-          "index": 1,
-          "word": "Claude",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Discussion about AI models and tools mentioned in the title.",
-      "language": "en",
-      "processed_at": "2026-11-22T16:06:18.298Z"
-    },
-    {
-      "title": "RANSAC, Explained: Consensus Fitting for Image Feature Matching",
-      "url": "https://towardsdatascience.com/ransac-explained-consensus-fitting-for-image-feature-matching/",
-      "source": "Towards Data Science",
-      "source_domain": "towardsdatascience.com",
-      "source_category": "tutorial",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T15:00:00.000Z",
-      "metaDescription": "How random sampling of 4 matched pairs, an error threshold, and inlier counts turn noisy SIFT matches into an accurate homography matrix.\nThe post RANSAC, Explained: Consensus Fitting for Image Featur",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.3290886269856239,
-      "crawledAt": "2026-11-22T16:05:37.129Z",
-      "id": "pweocj",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.9415319561958313,
-          "index": 1,
-          "word": "RA",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " Random sampling of 4 matched pairs, an error threshold, and inlier counts turn noisy SIFT matches into accurate homography matrix.",
-      "language": "en",
-      "processed_at": "2026-11-22T16:06:24.563Z"
-    },
-    {
-      "title": "Looped Transformers: 2x Deeper Without More Weights",
-      "url": "https://www.youtube.com/watch?v=TPtfyKEAk6c",
-      "source": "Prompt Engineering",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T14:00:19.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 4,
-      "confidence": 0.2592396583620035,
-      "crawledAt": "2026-11-22T16:05:58.566Z",
-      "id": "ou5al0",
-      "entities": [],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-22T16:06:24.653Z"
-    },
-    {
-      "title": "This New AI Architecture Makes Local Models Smarter",
-      "url": "https://www.youtube.com/watch?v=TPtfyKEAk6c",
-      "source": "Prompt Engineering",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T14:00:19.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 5,
-      "confidence": 0.5378862864836751,
-      "crawledAt": "2026-11-23T14:15:50.015Z",
-      "id": "vqh0n3",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.8518391251564026,
-          "index": 7,
-          "word": "Models",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Announcement or discussion about new AI model releases and updates.",
-      "language": "en",
-      "processed_at": "2026-11-23T14:34:16.901Z"
-    },
-    {
-      "title": "Top Python Game Engines",
-      "url": "https://realpython.com/top-python-game-engines/",
-      "source": "Real Python",
-      "source_domain": "realpython.com",
-      "source_category": "tutorial",
-      "source_priority": "medium",
-      "pubDate": "2026-11-22T14:00:00.000Z",
-      "metaDescription": "You can use several Python game engines for crafting video games using your existing Python skills. Popular Python game engines are Pygame, Arcade, and Ren’Py, each offering unique features. In this t",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.3309685805377919,
-      "crawledAt": "2026-11-23T14:16:06.224Z",
-      "id": "gixxop",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.929045557975769,
-          "index": 4,
-          "word": "Engine",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " Pygame, Arcade, and Ren’Py, each offering unique features. You can use several Python game engines for crafting video games using your existing Python skills.",
-      "language": "en",
-      "processed_at": "2026-11-23T14:34:26.235Z"
-    },
-    {
-      "title": "Multilingual Voice Agent QA: The Test Harness That Catches Accent Drift Before Customers Do",
-      "url": "https://pub.towardsai.net/multilingual-voice-agent-qa-the-test-harness-that-catches-accent-drift-before-customers-do-b5e776969e6a?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T13:01:03.000Z",
-      "metaDescription": "",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.2894162039905059,
-      "crawledAt": "2026-11-22T16:05:44.890Z",
-      "id": "wzd45r",
-      "entities": [],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-11-22T16:06:32.908Z"
-    },
-    {
-      "title": "How AI Changes the Four Types of Analytics for Data Scientists",
-      "url": "https://towardsdatascience.com/how-ai-changes-the-four-types-of-analytics-for-data-scientists/",
-      "source": "Towards Data Science",
-      "source_domain": "towardsdatascience.com",
-      "source_category": "tutorial",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T13:00:00.000Z",
-      "metaDescription": "Treat AI agents as junior teammates and move up the abstraction ladder, owning problem framing, model evaluation, and business partnership.\nThe post How AI Changes the Four Types of Analytics for Data",
-      "category": "ai-agents",
-      "difficulty": 4,
-      "confidence": 0.8516706007698397,
-      "crawledAt": "2026-11-22T16:05:37.177Z",
-      "id": "wllijq",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.912470817565918,
-          "index": 14,
-          "word": "Scientists",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "The post How AI Changes the Four Types of Analytics for Data for Data. Treat AI agents as junior teammates and move up the abstraction ladder.",
-      "language": "en",
-      "processed_at": "2026-11-22T16:06:42.071Z"
-    },
-    {
-      "title": "I Didn’t Realize Python Could Do This Without Extra Libraries",
-      "url": "https://python.plainenglish.io/i-didnt-realize-python-could-do-this-without-extra-libraries-2de8e6d499bf?source=rss----78073def27b8---4",
-      "source": "Python in Plain English",
-      "source_domain": "python.plainenglish.io",
-      "source_category": "medium",
-      "source_priority": "medium",
-      "pubDate": "2026-11-22T11:56:59.000Z",
-      "metaDescription": "These built-in Python tricks helped me solve everyday problems without installing another package.\nContinue reading on Python in Plain English »",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.25443094704149904,
-      "crawledAt": "2026-11-22T16:05:48.768Z",
-      "id": "yafk0y",
-      "entities": [],
-      "summary": " These built-in Python tricks helped me solve everyday problems without installing another package. These built in Python tricks help me solve problems without a new package.",
-      "language": "en",
-      "processed_at": "2026-11-22T16:07:05.106Z"
-    },
-    {
-      "title": "Banks Have Had It Up to Here With Your AI Agent",
-      "url": "https://www.wired.com/story/banks-are-cracking-down-on-ai-agents/",
-      "source": "Wired AI",
-      "source_domain": "wired.com",
-      "source_category": "news",
-      "source_priority": "high",
-      "pubDate": "2026-11-22T11:00:00.000Z",
-      "metaDescription": "Major US financial institutions are banning third-party bots from logging into your accounts—and warning that any costly bot mistakes are strictly your problem.",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.9698678734449616,
-      "crawledAt": "2026-11-22T16:05:36.048Z",
-      "id": "4hqbo9",
-      "entities": [],
-      "summary": "Major US financial institutions are banning third-party bots from logging into their accounts. The ban is aimed at preventing bot bot mistakes.",
-      "language": "en",
-      "processed_at": "2026-11-22T16:07:12.207Z"
     }
   ],
-  "processedAt": "2026-12-07T07:25:49.163Z",
+  "processedAt": "2026-12-07T21:49:48.562Z",
   "categories": [
-    "ai-agents",
-    "infrastructure",
-    "developer-tool",
-    "creative-ai",
-    "research-paper",
-    "tutorial-guide",
-    "product-launch",
-    "safety-ethics",
     "model-release",
-    "industry-news"
+    "creative-ai",
+    "ai-agents",
+    "developer-tool",
+    "infrastructure",
+    "safety-ethics",
+    "tutorial-guide",
+    "industry-news",
+    "research-paper",
+    "product-launch"
   ],
   "processingMethod": "ai-powered",
-  "newArticlesProcessed": 8,
-  "existingArticlesKept": 880,
+  "newArticlesProcessed": 64,
+  "existingArticlesKept": 882,
   "cleanupApplied": true,
-  "cleanedUpCount": 6,
+  "cleanedUpCount": 14,
   "rollingWindowDays": 15
 }
