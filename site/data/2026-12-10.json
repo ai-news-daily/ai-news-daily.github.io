@@ -1,9 +1,2244 @@
 {
-  "crawledAt": "2026-12-10T02:45:03.175Z",
+  "crawledAt": "2026-12-10T19:25:39.394Z",
   "totalSources": 70,
-  "totalArticles": 58,
+  "totalArticles": 132,
   "aiFilterUsed": true,
   "articles": [
+    {
+      "title": "You & Dot",
+      "url": "https://www.youtube.com/watch?v=yMjaeaVdmm8",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T19:07:27.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.7300980451373221,
+      "crawledAt": "2026-12-10T19:24:59.611Z",
+      "id": "rl4o5d",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9952772855758667,
+          "index": 1,
+          "word": "You",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9982447028160095,
+          "index": 2,
+          "word": "&",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9982763528823853,
+          "index": 3,
+          "word": "Dot",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:25:52.153Z"
+    },
+    {
+      "title": "How I Run Local LLMs on a Standard Laptop Without Killing My RAM",
+      "url": "https://pub.towardsai.net/how-i-run-local-llms-on-a-standard-laptop-without-killing-my-ram-4bb75b4dcd2c?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T19:01:01.000Z",
+      "metaDescription": "Why default model weights crash 16 GB machines — and the exact quantization, context-window, KV-cache, and OS memory settings that deliver…\nContinue reading on Towards AI »",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.3182826544230513,
+      "crawledAt": "2026-12-10T19:24:35.749Z",
+      "id": "fhk7oc",
+      "entities": [],
+      "summary": " The exact quantization, context-window, KV-cache, and OS memory settings that deliver…Continue reading on Towards AI.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:26:11.410Z"
+    },
+    {
+      "title": "Amazon SageMaker AI now announces integration with AWS Glue Data Catalog and AWS Context",
+      "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-ai-now-announces-integration-with-aws-glue-data-catalog-and-aws-context/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T18:52:09.000Z",
+      "metaDescription": "Amazon SageMaker AI now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets, using",
+      "category": "product-launch",
+      "difficulty": 8,
+      "confidence": 0.9663412198633159,
+      "crawledAt": "2026-12-10T19:24:25.501Z",
+      "id": "vli12f",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9964789748191833,
+          "index": 1,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9961300492286682,
+          "index": 2,
+          "word": "Sage",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9983179569244385,
+          "index": 3,
+          "word": "##M",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9960954189300537,
+          "index": 4,
+          "word": "##aker",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9784837365150452,
+          "index": 5,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8211605548858643,
+          "index": 11,
+          "word": "##WS",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.801509439945221,
+          "index": 15,
+          "word": "Cat",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9492891430854797,
+          "index": 18,
+          "word": "A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9322507381439209,
+          "index": 19,
+          "word": "##WS",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8331279158592224,
+          "index": 21,
+          "word": "##text",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Amazon SageMaker now integrates with AWS Glue Data Catalog and AWS Context. Teams can discover, govern, and reuse models, feature groups, evaluators, and datasets alongside their data assets.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:26:23.986Z"
+    },
+    {
+      "title": "Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser",
+      "url": "https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T18:41:42.000Z",
+      "metaDescription": "Egg: \"Let’s go on a campaign. Siege a castle, squash a rebel lord!\"",
+      "category": "creative-ai",
+      "difficulty": 7,
+      "confidence": 0.2684001750907643,
+      "crawledAt": "2026-12-10T19:24:06.756Z",
+      "id": "sk0jch",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9894517064094543,
+          "index": 12,
+          "word": "Knight",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9961376190185547,
+          "index": 13,
+          "word": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.997926652431488,
+          "index": 14,
+          "word": "the",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9963994026184082,
+          "index": 15,
+          "word": "Seven",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9984580278396606,
+          "index": 16,
+          "word": "Kingdoms",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9086981415748596,
+          "index": 17,
+          "word": "S",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9952902793884277,
+          "index": 18,
+          "word": "##2",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " \"Let’s go on a campaign. Siege a castle, squash a rebel lord,\" says the author.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:26:34.785Z"
+    },
+    {
+      "title": "Only AI Can Understand ‘Neuralese.’ That’s a Problem for Humans",
+      "url": "https://www.wired.com/story/great-the-robots-are-speaking-in-tongues-now/",
+      "source": "Wired AI",
+      "source_domain": "wired.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T18:38:50.000Z",
+      "metaDescription": "The risks of secret, machine-only language are only getting stronger as AI models get smarter.",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.6431451914516139,
+      "crawledAt": "2026-12-10T19:24:13.521Z",
+      "id": "nq7jbj",
+      "entities": [],
+      "summary": " The risks of secret, machine-only language are only getting stronger as AI models get smarter. The risks are only increasing as AI model gets smarter.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:26:45.143Z"
+    },
+    {
+      "title": "The Highway Through High-Dimensional Space: A Visual Guide to HNSW",
+      "url": "https://pub.towardsai.net/the-highway-through-high-dimensional-space-a-visual-guide-to-hnsw-60651286d703?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T18:01:03.000Z",
+      "metaDescription": "",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.5712012346442727,
+      "crawledAt": "2026-12-10T19:24:35.823Z",
+      "id": "i54unh",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.8757632970809937,
+          "index": 15,
+          "word": "H",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8747648000717163,
+          "index": 16,
+          "word": "##NS",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:26:45.269Z"
+    },
+    {
+      "title": "Accelerate data preparation with the Amazon SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/accelerate-data-preparation-with-the-amazon-sagemaker-ai-optimizer/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T17:09:29.000Z",
+      "metaDescription": "Amazon SageMaker AI optimizer is an agent-guided experience that takes you from a task description to training-ready data. This post walks through the data preparation stage: generating synthetic labe",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.31348066304278893,
+      "crawledAt": "2026-12-10T19:24:25.676Z",
+      "id": "43vmcy",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9904383420944214,
+          "index": 9,
+          "word": "Amazon",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9935309290885925,
+          "index": 10,
+          "word": "Sage",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9802367687225342,
+          "index": 11,
+          "word": "##M",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.971145510673523,
+          "index": 12,
+          "word": "##aker",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Amazon's SageMaker AI optimizer is an agent-guided experience that takes you from a task to a training session.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:27:05.704Z"
+    },
+    {
+      "title": "From approval to enforcement: How Hyland and AWS built AI agent governance with AgentCore",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T17:02:23.000Z",
+      "metaDescription": "Hyland and AWS built and tested a prototype on Amazon Bedrock AgentCore that gives each AI agent version a signed, committee-approved passport and checks it on every call. See what a passport is, how ",
+      "category": "ai-agents",
+      "difficulty": 6,
+      "confidence": 0.9393178281943241,
+      "crawledAt": "2026-12-10T19:24:25.875Z",
+      "id": "j0ffun",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9939369559288025,
+          "index": 7,
+          "word": "H",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9647692441940308,
+          "index": 8,
+          "word": "##yland",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.9980179667472839,
+          "index": 10,
+          "word": "A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9879776835441589,
+          "index": 11,
+          "word": "##WS",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.8883491158485413,
+          "index": 13,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Hyland and AWS built and tested a prototype on Amazon's Bedrock AgentCore. Each AI agent version has a signed, committee-approved passport and checks it on every call.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:27:16.300Z"
+    },
+    {
+      "title": "AI Is Learning Physics by Watching Videos, and Getting It Weirdly Right",
+      "url": "https://pub.towardsai.net/ai-is-learning-physics-by-watching-videos-and-getting-it-weirdly-right-504358100b80?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T17:01:03.000Z",
+      "metaDescription": "No equations, no textbooks. Just millions of clips, and somehow the machine works out gravity on its own.\nContinue reading on Towards AI »",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.559664855168439,
+      "crawledAt": "2026-12-10T19:24:35.963Z",
+      "id": "t3ufcr",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.8333619236946106,
+          "index": 1,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The machine works out gravity on its own. No equations, no equations, and no textbooks. Just millions of clips, and somehow the machine works.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:27:26.622Z"
+    },
+    {
+      "title": "Into the Omniverse: How Developers Turn Ideas Into Simulations With Frontier AI Agents",
+      "url": "https://blogs.nvidia.com/blog/developers-simulation-frontier-ai-agents/",
+      "source": "NVIDIA Blog",
+      "source_domain": "blogs.nvidia.com",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T17:00:35.000Z",
+      "metaDescription": "Turning a simulation idea into a working application means assembling assets, connecting physics and rendering, and checking that the scene behaves as intended. Developers are combining frontier AI mo",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.949535986219639,
+      "crawledAt": "2026-12-10T19:23:58.444Z",
+      "id": "x2rvvu",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9884549975395203,
+          "index": 3,
+          "word": "O",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8515088558197021,
+          "index": 23,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Developers are combining frontier AI mo with a working application. Turning a simulation idea into a working app means assembling assets, connecting physics and rendering.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:27:36.697Z"
+    },
+    {
+      "title": "Getting started with ChatGPT Space",
+      "url": "https://www.youtube.com/watch?v=2JThQ9PPw7s",
+      "source": "OpenAI",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T17:00:02.000Z",
+      "metaDescription": "",
+      "category": "infrastructure",
+      "difficulty": 5,
+      "confidence": 0.3003221935010543,
+      "crawledAt": "2026-12-10T19:24:59.666Z",
+      "id": "78zpyp",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9952654838562012,
+          "index": 4,
+          "word": "Cha",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9888919591903687,
+          "index": 6,
+          "word": "##GP",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9930939078330994,
+          "index": 7,
+          "word": "##T",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9944234490394592,
+          "index": 8,
+          "word": "Space",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Discussion about AI models and tools mentioned in the title.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:27:36.776Z"
+    },
+    {
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "source": "Google AI Blog",
+      "source_domain": "blog.google",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T17:00:00.000Z",
+      "metaDescription": "Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API. See what's new.",
+      "category": "model-release",
+      "difficulty": 4,
+      "confidence": 0.5569454579789653,
+      "crawledAt": "2026-12-10T19:24:01.893Z",
+      "id": "4su8d1",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8702642321586609,
+          "index": 4,
+          "word": "S",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9620266556739807,
+          "index": 6,
+          "word": "##ID",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Google updates SynthID Detector to check C2PA Content Credentials and launches the Verify AI API.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:27:46.192Z"
+    },
+    {
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI Blog",
+      "source_domain": "blog.google",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T17:00:00.000Z",
+      "metaDescription": "Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code. See what's new.",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.28299794514713233,
+      "crawledAt": "2026-12-10T19:24:02.040Z",
+      "id": "3vn1h5",
+      "entities": [],
+      "summary": " Google Playground expands to 30+ new countries and 40+ languages. Build and share browser games without writing code.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:27:55.114Z"
+    },
+    {
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI Blog",
+      "source_domain": "blog.google",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T17:00:00.000Z",
+      "metaDescription": "Google Search Live now delivers visual responses to support voice conversations. Get the details.",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.3807947119377617,
+      "crawledAt": "2026-12-10T19:24:02.143Z",
+      "id": "1biy0j",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9963772892951965,
+          "index": 1,
+          "word": "Search",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9957231879234314,
+          "index": 2,
+          "word": "Live",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Google Search Live now delivers visual responses to support voice conversations. Get the details. Google Search is now live on Google Search.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:28:03.308Z"
+    },
+    {
+      "title": "How GUESS builds shoppable looks with Amazon Bedrock",
+      "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/",
+      "source": "AWS Machine Learning",
+      "source_domain": "aws.amazon.com",
+      "source_category": "cloud",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T16:52:43.000Z",
+      "metaDescription": "GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests like \"a date night outfit that sparkles\" into complete, shoppable looks from its live catalog. This post descri",
+      "category": "infrastructure",
+      "difficulty": 6,
+      "confidence": 0.5661932216037164,
+      "crawledAt": "2026-12-10T19:24:26.074Z",
+      "id": "oxa59v",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9634994268417358,
+          "index": 2,
+          "word": "G",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8492955565452576,
+          "index": 3,
+          "word": "##UE",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8321835994720459,
+          "index": 4,
+          "word": "##SS",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9350167512893677,
+          "index": 11,
+          "word": "Bed",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9459363222122192,
+          "index": 12,
+          "word": "##rock",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " GUESS built a virtual styling assistant on Amazon Bedrock that turns open-ended requests into complete, shoppable looks.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:28:14.352Z"
+    },
+    {
+      "title": "The 2027 Rivian R2 more than lives up to the hype",
+      "url": "https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T16:19:39.000Z",
+      "metaDescription": "The electric midsize SUV goes right to the head of the pack.",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.2758032548976294,
+      "crawledAt": "2026-12-10T19:24:06.970Z",
+      "id": "cp3u44",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9720262289047241,
+          "index": 4,
+          "word": "R",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9266872406005859,
+          "index": 6,
+          "word": "##ian",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The electric midsize SUV goes right to the head of the pack. The electric SUV goes into the back of the car.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:28:22.934Z"
+    },
+    {
+      "title": "The US needs rare earth minerals. This startup has a cleaner way to get them.",
+      "url": "https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T15:15:14.000Z",
+      "metaDescription": "Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.",
+      "category": "developer-tool",
+      "difficulty": 4,
+      "confidence": 0.2603563052303029,
+      "crawledAt": "2026-12-10T19:24:07.131Z",
+      "id": "o9m455",
+      "entities": [
+        {
+          "entity": "B-LOC",
+          "score": 0.9990971088409424,
+          "index": 2,
+          "word": "US",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Alta says it's ready to scale up e-waste process for rare earths used in consumer gadgets.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:28:59.259Z"
+    },
+    {
+      "title": "LAI #155: What Actually Slows Down Your AI Agent?",
+      "url": "https://pub.towardsai.net/lai-155-what-actually-slows-down-your-ai-agent-8bceb714607e?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T15:01:04.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9148602892632386,
+      "crawledAt": "2026-12-10T19:24:36.218Z",
+      "id": "5oa1r4",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:29:07.784Z"
+    },
+    {
+      "title": "Investing in San Francisco",
+      "url": "https://openai.com/index/investing-in-san-francisco-housing",
+      "source": "OpenAI Blog",
+      "source_domain": "openai.com",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T15:00:00.000Z",
+      "metaDescription": "OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.25962797203220256,
+      "crawledAt": "2026-12-10T19:23:55.428Z",
+      "id": "yxsfxh",
+      "entities": [
+        {
+          "entity": "B-LOC",
+          "score": 0.9993873238563538,
+          "index": 5,
+          "word": "San",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-LOC",
+          "score": 0.9991103410720825,
+          "index": 6,
+          "word": "Francisco",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The goal is to help stalled housing projects in San Francisco break ground. OpenAI is committing up to $100 million in loans to the Housing Accelerator Fund.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:29:17.871Z"
+    },
+    {
+      "title": "Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog",
+      "url": "https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/",
+      "source": "Ars Technica",
+      "source_domain": "arstechnica.com",
+      "source_category": "news",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T15:00:00.000Z",
+      "metaDescription": "\"Launch capacity remains the biggest constraint to unlocking the global space economy.\"",
+      "category": "product-launch",
+      "difficulty": 4,
+      "confidence": 0.29257101004210767,
+      "crawledAt": "2026-12-10T19:24:07.254Z",
+      "id": "u6uzj7",
+      "entities": [
+        {
+          "entity": "B-PER",
+          "score": 0.9994252920150757,
+          "index": 1,
+          "word": "Eric",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9990944862365723,
+          "index": 2,
+          "word": "Schmidt",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " \"Launch capacity remains the biggest constraint to unlocking the global space economy\" \"Launchcapacity remains the largest constraint to unlock the globalSpace economy\"",
+      "language": "en",
+      "processed_at": "2026-12-10T19:29:27.570Z"
+    },
+    {
+      "title": "Benchmarking Small Local LLMs for Text Classification with Scikit-Ollama",
+      "url": "https://www.kdnuggets.com/benchmarking-small-local-llms-for-text-classification-with-scikit-ollama",
+      "source": "KDnuggets",
+      "source_domain": "kdnuggets.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T15:00:00.000Z",
+      "metaDescription": "Learn how to benchmark three small local LLMs (Llama 3.2, Qwen 2.5, and Phi-3) with Scikit-Ollama on zero-shot and few-shot text classification, comparing accuracy, latency, and common failure modes.",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.25475385313909843,
+      "crawledAt": "2026-12-10T19:25:30.617Z",
+      "id": "1ul9ve",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.949040949344635,
+          "index": 11,
+          "word": "Classification",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Learn how to benchmark three small local LLMs with Scikit-Ollama on zero-shot and few-shot text classification.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:29:39.411Z"
+    },
+    {
+      "title": "Honoring human rights defenders",
+      "url": "https://openai.com/index/honoring-human-rights-defenders",
+      "source": "OpenAI Blog",
+      "source_domain": "openai.com",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T14:00:00.000Z",
+      "metaDescription": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+      "category": "safety-ethics",
+      "difficulty": 3,
+      "confidence": 0.28217255869306024,
+      "crawledAt": "2026-12-10T19:23:55.549Z",
+      "id": "dluzvd",
+      "entities": [],
+      "summary": " On Human Rights Day, OpenAI shares resources for human rights defenders. Learn how to secure your account, manage data, and report concerns.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:29:48.540Z"
+    },
+    {
+      "title": "AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps",
+      "url": "https://www.wired.com/story/flora-ai-ivy-agent/",
+      "source": "Wired AI",
+      "source_domain": "wired.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T14:00:00.000Z",
+      "metaDescription": "Flora’s new AI agent, Ivy, ditches the chatbot prompt box for a digital whiteboard that can connect to Photoshop and Figma.",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.6423221162334746,
+      "crawledAt": "2026-12-10T19:24:13.674Z",
+      "id": "2xgai8",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9467324018478394,
+          "index": 1,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9872691035270691,
+          "index": 2,
+          "word": "Start",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9844731688499451,
+          "index": 3,
+          "word": "##ups",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9621315002441406,
+          "index": 4,
+          "word": "Are",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "The chatbot is a digital whiteboard that can connect to Photoshop and Figma. The chatbot can also be used to connect to the internet.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:29:58.983Z"
+    },
+    {
+      "title": "NiceGUI: A Browser Frontend for Your Python Code",
+      "url": "https://realpython.com/nicegui/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T14:00:00.000Z",
+      "metaDescription": "NiceGUI is a Python framework for building web and desktop UIs, so you can give a script a frontend without picking up a web stack. Say you’ve written a script that does useful work. A colleague wants",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.3582729743210076,
+      "crawledAt": "2026-12-10T19:25:36.039Z",
+      "id": "z9f2ae",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9204154014587402,
+          "index": 13,
+          "word": "Python",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8921701908111572,
+          "index": 14,
+          "word": "Code",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " NiceGUI is a Python framework for building web and desktop UIs. You can give a script a frontend without picking up a web stack.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:30:22.793Z"
+    },
+    {
+      "title": "The Download: An AI doomsday forecast and the end of gas stations",
+      "url": "https://www.technologyreview.com/2026/12/10/1152196/the-download-ai-2027-doomsday-forecast-gas-stations-evs/",
+      "source": "MIT Technology Review",
+      "source_domain": "technologyreview.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T13:10:00.000Z",
+      "metaDescription": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. A landmark report forecast AI doom by 2030. We checked if it’s",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.5876962675250234,
+      "crawledAt": "2026-12-10T19:24:11.912Z",
+      "id": "ug7ley",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9961009621620178,
+          "index": 6,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The Download is a daily dose of what's going on in the world of technology. We checked if it's going to be a good time for the world's future.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:30:36.661Z"
+    },
+    {
+      "title": "7 Real-Time AI Models for Natural Voice Conversations",
+      "url": "https://www.kdnuggets.com/7-real-time-ai-models-for-natural-voice-conversations",
+      "source": "KDnuggets",
+      "source_domain": "kdnuggets.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T13:00:00.000Z",
+      "metaDescription": "Which speech-to-speech AI models offer the most natural conversations? We compare seven leading models on response speed, interruptions, task completion, and cost.",
+      "category": "ai-agents",
+      "difficulty": 5,
+      "confidence": 0.33829703292081037,
+      "crawledAt": "2026-12-10T19:25:30.764Z",
+      "id": "c0hzr3",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8131645917892456,
+          "index": 4,
+          "word": "Time",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " We compare seven leading models on response speed, interruptions, task completion, and cost. We compare the best speech-to-speech AI models to the most natural conversations.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:31:01.736Z"
+    },
+    {
+      "title": "Building a Custom Hermes Plugin: From Idea to Pip Install in One Evening",
+      "url": "https://generativeai.pub/building-a-custom-hermes-plugin-from-idea-to-pip-install-in-one-evening-308a919600f6?source=rss----440100e76000---4",
+      "source": "Generative AI",
+      "source_domain": "generativeai.pub",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T12:28:28.000Z",
+      "metaDescription": "Every part is documented. The journey between them isn’t.\nContinue reading on Generative AI »",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.4189739170213849,
+      "crawledAt": "2026-12-10T19:24:48.439Z",
+      "id": "mqq1w",
+      "entities": [
+        {
+          "entity": "B-PER",
+          "score": 0.9626650810241699,
+          "index": 14,
+          "word": "Pi",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The journey between them isn’t documented. Every part is documented. The journey to the world is documented.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:31:11.216Z"
+    },
+    {
+      "title": "7 Concepts to Understand When Building AI Agents",
+      "url": "https://generativeai.pub/7-concepts-to-understand-when-building-ai-agents-c05af7e58077?source=rss----440100e76000---4",
+      "source": "Generative AI",
+      "source_domain": "generativeai.pub",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T12:23:52.000Z",
+      "metaDescription": "Learn how an AI agent uses tools and tracks its work.\nContinue reading on Generative AI »",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9665339150018329,
+      "crawledAt": "2026-12-10T19:24:48.542Z",
+      "id": "hwlxpq",
+      "entities": [],
+      "summary": " AI agent uses tools and tracks its work. The AI agent can be used to help people understand the work of an AI agent.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:31:21.111Z"
+    },
+    {
+      "title": "OpenAI Wants to Cap Superintelligence With One Number. It Doesn’t Know What Happens at the Next One",
+      "url": "https://generativeai.pub/openai-wants-to-cap-superintelligence-with-one-number-it-doesnt-know-what-happens-at-the-next-one-ad51cb9f547c?source=rss----440100e76000---4",
+      "source": "Generative AI",
+      "source_domain": "generativeai.pub",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T12:20:33.000Z",
+      "metaDescription": "OpenAI’s chief scientist published the score behind every model since GPT-3.5 and proposed it as an industry limit. Eight days later…\nContinue reading on Generative AI »",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.6190887250859736,
+      "crawledAt": "2026-12-10T19:24:48.731Z",
+      "id": "u3jc4c",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.99453204870224,
+          "index": 1,
+          "word": "Open",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.982155442237854,
+          "index": 2,
+          "word": "##A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8907128572463989,
+          "index": 3,
+          "word": "##I",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " OpenAI’s chief scientist published the score behind every model since GPT-3.5 and proposed it as an industry limit.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:31:33.877Z"
+    },
+    {
+      "title": "5 Data Science Interview Scenarios That Test How You Actually Think",
+      "url": "https://pub.towardsai.net/5-data-science-interview-scenarios-that-test-how-you-actually-think-084a885ccfbc?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T12:01:02.000Z",
+      "metaDescription": "Day 1 of 100 | 500 Data Science Interview Questions\nContinue reading on Towards AI »",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.2960159887811824,
+      "crawledAt": "2026-12-10T19:24:36.716Z",
+      "id": "cckdrn",
+      "entities": [],
+      "summary": " Day 1 of 100: 500 Data Science Interview Questions. Day 1: 500 data Science Interview questions. Day 2: 500Data Science Interviews: Data Science interview Questions: 500data Science Interview Question: 500, 500 Data science Interview Questions: 100 Data Science Questions.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:31:59.996Z"
+    },
+    {
+      "title": "AI Agent Harness Failures: 8 Silent Bugs and the Code That Fixed Them",
+      "url": "https://towardsdatascience.com/ai-agent-harness-failures-8-silent-bugs-and-the-code-that-fixed-them/",
+      "source": "Towards Data Science",
+      "source_domain": "towardsdatascience.com",
+      "source_category": "tutorial",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T12:00:00.000Z",
+      "metaDescription": "Running qikly on gemini-3.5-flash-lite exposed an 18-of-20 repeat loop, a hung call, and leaked YAML criteria, each caught by a check in code.\nThe post AI Agent Harness Failures: 8 Silent Bugs and the",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.8475411805832406,
+      "crawledAt": "2026-12-10T19:24:15.605Z",
+      "id": "1p1fdw",
+      "entities": [],
+      "summary": "The post AI Agent Harness Failures. The post AIAgent Failures is a new look at the software's code.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:32:12.806Z"
+    },
+    {
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "source": "Two Minute Papers",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T09:22:15.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 7,
+      "confidence": 0.9566996113539457,
+      "crawledAt": "2026-12-10T19:24:52.883Z",
+      "id": "xi2wn7",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9972167015075684,
+          "index": 1,
+          "word": "N",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9875354766845703,
+          "index": 3,
+          "word": "##DI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9045564532279968,
+          "index": 4,
+          "word": "##A",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9935308694839478,
+          "index": 7,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9538637399673462,
+          "index": 8,
+          "word": "Just",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9840359091758728,
+          "index": 9,
+          "word": "Made",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8279388546943665,
+          "index": 10,
+          "word": "Game",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8125216364860535,
+          "index": 11,
+          "word": "Physics",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:33:30.293Z"
+    },
+    {
+      "title": "An AI Startup Is Enlisting Robots to Break China’s Grip on Manufacturing",
+      "url": "https://www.wired.com/story/black-forest-labs-acquires-mimic-robotics/",
+      "source": "Wired AI",
+      "source_domain": "wired.com",
+      "source_category": "news",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T08:00:00.000Z",
+      "metaDescription": "Black Forest Labs made its name building AI models that generate images. It’s betting it can use that technology to power robots—and return Europe to its former industrial glory.",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.3246591693106041,
+      "crawledAt": "2026-12-10T19:24:13.833Z",
+      "id": "vptq5y",
+      "entities": [
+        {
+          "entity": "B-LOC",
+          "score": 0.9996424317359924,
+          "index": 13,
+          "word": "China",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Black Forest Labs made its name building AI models that generate images. It's betting it can use that technology to power robots.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:33:39.386Z"
+    },
+    {
+      "title": "Google’s New SDLC Guide Reveals Why Vibe Coding Isn’t Enough for Real AI Engineering",
+      "url": "https://python.plainenglish.io/googles-new-sdlc-guide-reveals-why-vibe-coding-isn-t-enough-for-real-ai-engineering-b2af6f2f3f18?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:57:22.000Z",
+      "metaDescription": "AI can build an app in minutes, but building reliable software takes more than clever prompts. Google’s new SDLC guide explains why…\nContinue reading on Python in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.2664748760145274,
+      "crawledAt": "2026-12-10T19:24:45.944Z",
+      "id": "cwtobb",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9977787733078003,
+          "index": 1,
+          "word": "Google",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9537785053253174,
+          "index": 5,
+          "word": "SD",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9688147306442261,
+          "index": 6,
+          "word": "##LC",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8057405352592468,
+          "index": 22,
+          "word": "AI",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " AI can build an app in minutes, but it takes a long time to build. Google's new guide explains how to do it.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:34:05.895Z"
+    },
+    {
+      "title": "The Python Script I Wrote to Avoid 10 Minutes of Work",
+      "url": "https://python.plainenglish.io/the-python-script-i-wrote-to-avoid-10-minutes-of-work-75325f94dfe0?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:56:33.000Z",
+      "metaDescription": "",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.2747608414037428,
+      "crawledAt": "2026-12-10T19:24:46.008Z",
+      "id": "y7vxqu",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8329501152038574,
+          "index": 2,
+          "word": "Python",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9928075671195984,
+          "index": 3,
+          "word": "Sc",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9844120740890503,
+          "index": 4,
+          "word": "##rip",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9691957235336304,
+          "index": 5,
+          "word": "##t",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:34:06.002Z"
+    },
+    {
+      "title": "Will AI Replace Jobs or Create a New Kind of Career?",
+      "url": "https://python.plainenglish.io/will-ai-replace-jobs-or-create-a-new-kind-of-career-44f8578d5996?source=rss----78073def27b8---4",
+      "source": "Python in Plain English",
+      "source_domain": "python.plainenglish.io",
+      "source_category": "medium",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:55:55.000Z",
+      "metaDescription": "Not a Medium member ? Keep reading for free by clicking here.\nContinue reading on Python in Plain English »",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.375341321099765,
+      "crawledAt": "2026-12-10T19:24:46.303Z",
+      "id": "eyxj02",
+      "entities": [],
+      "summary": "Not a Medium member? Keep reading on Python in Plain English. Keep reading for free by clicking here. Not a Medium Member? Keep a free read on Python.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:34:26.925Z"
+    },
+    {
+      "title": "git-signoff: Bringing Human Accountability Back to Agent-Powered Research",
+      "url": "https://arxiv.org/abs/2612.13894",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13894v1 Announce Type: new \nAbstract: As coding agents author a growing share of research and production code, traditional code review risks degrading into agent-led adversarial testing and",
+      "category": "research-paper",
+      "difficulty": 5,
+      "confidence": 0.39811658060706356,
+      "crawledAt": "2026-12-10T19:25:12.060Z",
+      "id": "p6sshr",
+      "entities": [],
+      "summary": "As a result of the new code, the code will be used to help develop and develop new products. The new code will include a new version of the code.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:35:44.468Z"
+    },
+    {
+      "title": "ELIAS: Efficient LLM Inference via Adaptive Speculative Decoding in the Collaborative Edge-Cloud Continuum",
+      "url": "https://arxiv.org/abs/2612.13901",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13901v1 Announce Type: new \nAbstract: Nowadays, LLMs are transforming smart mobile applications but demand high-quality, efficient responses. Edge computing is a solution, yet existing meth",
+      "category": "infrastructure",
+      "difficulty": 6,
+      "confidence": 0.28827779152314864,
+      "crawledAt": "2026-12-10T19:25:12.252Z",
+      "id": "iai1rn",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8098674416542053,
+          "index": 9,
+          "word": "LL",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.8919163942337036,
+          "index": 24,
+          "word": "Col",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8130267858505249,
+          "index": 28,
+          "word": "Edge",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8196218013763428,
+          "index": 32,
+          "word": "##tinuum",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Edge computing is a solution, yet existing meth is a solutions, yet already existing meth. \"Edge computing is the solution, but demand high-quality, efficient responses\"",
+      "language": "en",
+      "processed_at": "2026-12-10T19:35:55.798Z"
+    },
+    {
+      "title": "PatchlessBench: Can Coding Agents Spot High-Severity Fixes Inside the Patchless Window?",
+      "url": "https://arxiv.org/abs/2612.13924",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13924v1 Announce Type: new \nAbstract: When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the advisory appears, the fix i",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.39649935003511355,
+      "crawledAt": "2026-12-10T19:25:12.466Z",
+      "id": "knz6vk",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8416523337364197,
+          "index": 22,
+          "word": "##less",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " When a vulnerability in open-source software is fixed, the fix is committed in public before anyone announces it. Until the fix i.m. is made, the fixes are not available.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:36:08.182Z"
+    },
+    {
+      "title": "DTLPAC: Arithmetic Circuit for Scalable Decision-Theoretic Logic Programming",
+      "url": "https://arxiv.org/abs/2612.13959",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13959v1 Announce Type: new \nAbstract: Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty. They comb",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.2562619626748749,
+      "crawledAt": "2026-12-10T19:25:12.661Z",
+      "id": "l4drmx",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.8281427621841431,
+          "index": 1,
+          "word": "D",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.9149155616760254,
+          "index": 6,
+          "word": "Ari",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Decision-theoretic logic programs (DTLPs) provide a declarative framework for knowledge representation and decision-making under uncertainty.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:36:18.993Z"
+    },
+    {
+      "title": "Aldebaran: Algorithm-system Co-design via Micro-cluster Balancing and Adaptive Query Searching for Retrieval-Augmented Generation",
+      "url": "https://arxiv.org/abs/2612.13965",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13965v1 Announce Type: new \nAbstract: The proliferation of Retrieval-Augmented Generation (RAG) systems has driven distributed vector datastores to unprecedented scales, where retrieval lat",
+      "category": "developer-tool",
+      "difficulty": 5,
+      "confidence": 0.38037478611829945,
+      "crawledAt": "2026-12-10T19:25:12.866Z",
+      "id": "q7iqgj",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8919093608856201,
+          "index": 6,
+          "word": "Al",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8279734253883362,
+          "index": 8,
+          "word": "##ith",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The proliferation of distributed vector datastores has driven distributed vector data to unprecedented scales. retrieval lat lat lat is a new type of data retrieval.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:36:29.223Z"
+    },
+    {
+      "title": "Choosing the Second Check: Provenance-Guided Verification for AI Agents",
+      "url": "https://arxiv.org/abs/2612.13974",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13974v1 Announce Type: new \nAbstract: When standardizing on a single agent harness, system prompts, context rules, and tool sets become homogeneous, causing agents to share identical blind ",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9690866453236839,
+      "crawledAt": "2026-12-10T19:25:13.047Z",
+      "id": "7xl3w1",
+      "entities": [],
+      "summary": " The new system allows agents to share blindblindblindblindness. The new tool is designed to allow agents to work together.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:36:38.898Z"
+    },
+    {
+      "title": "RubricShift: How Observing Outputs Changes Visual Generation Evaluation",
+      "url": "https://arxiv.org/abs/2612.14003",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14003v1 Announce Type: new \nAbstract: Generation instructions describe what an image or video should depict, but often leave implicit how faithfully, consistently, or plausibly that content",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.4816241141713592,
+      "crawledAt": "2026-12-10T19:25:13.221Z",
+      "id": "u42rqx",
+      "entities": [],
+      "summary": " The Future of the Future: The future of the future is the future of a new generation of technology.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:36:48.722Z"
+    },
+    {
+      "title": "DecodingTrust-Lab: A Unified Red-Teaming Platform for Scientific LLM Agents",
+      "url": "https://arxiv.org/abs/2612.14029",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14029v1 Announce Type: new \nAbstract: As Large Language Model (LLM) agents become capable of carrying out complex scientific tasks with tools, they also raise the potential risk of misuse, ",
+      "category": "developer-tool",
+      "difficulty": 3,
+      "confidence": 0.5304578628983655,
+      "crawledAt": "2026-12-10T19:25:13.420Z",
+      "id": "fp19nd",
+      "entities": [],
+      "summary": " The new technology will allow people to carry out complex tasks with tools. It will also raise the risk of misuse.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:36:57.467Z"
+    },
+    {
+      "title": "ParetoPush: Expanding the Accuracy-Efficiency Frontier of Search Agents Beyond Their Natural Rollouts",
+      "url": "https://arxiv.org/abs/2612.14034",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14034v1 Announce Type: new \nAbstract: Search agents must balance answer accuracy against the cost of tool calls. Existing methods optimize this trade-off over the policy's natural rollouts,",
+      "category": "safety-ethics",
+      "difficulty": 4,
+      "confidence": 0.2853452302468564,
+      "crawledAt": "2026-12-10T19:25:13.621Z",
+      "id": "twql8t",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8527751564979553,
+          "index": 3,
+          "word": "##o",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9000094532966614,
+          "index": 4,
+          "word": "##P",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Existing methods optimize this trade-off over the policy's natural roll-out. Existing ways optimize thistrade-off.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:37:07.145Z"
+    },
+    {
+      "title": "Creation Method of Komorebi Design Using Deep Learning and Evolutionary Algorithm",
+      "url": "https://arxiv.org/abs/2612.14083",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14083v1 Announce Type: new \nAbstract: This study proposes an optimization method based on qualitative scores, specifically focusing on the similarity to nature-like features. The key to the",
+      "category": "creative-ai",
+      "difficulty": 9,
+      "confidence": 0.5624817639782949,
+      "crawledAt": "2026-12-10T19:25:13.989Z",
+      "id": "y2tjpw",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8214430212974548,
+          "index": 7,
+          "word": "Design",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9551851153373718,
+          "index": 9,
+          "word": "Deep",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9577188491821289,
+          "index": 10,
+          "word": "Learning",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9596594572067261,
+          "index": 13,
+          "word": "##ary",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9228754043579102,
+          "index": 14,
+          "word": "Al",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9065991640090942,
+          "index": 15,
+          "word": "##gor",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9771653413772583,
+          "index": 16,
+          "word": "##ith",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The study proposes an optimization method based on qualitative scores, specifically focusing on the similarity to nature-like features. The key to the study is the similarity of nature- like features.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:37:29.353Z"
+    },
+    {
+      "title": "PIKA: A Physics-Informed Koopman Autoencoder for Glacier Mass Balance Forecasting",
+      "url": "https://arxiv.org/abs/2612.13758",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13758v1 Announce Type: new \nAbstract: Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise. Yet",
+      "category": "research-paper",
+      "difficulty": 4,
+      "confidence": 0.28213142336331226,
+      "crawledAt": "2026-12-10T19:25:23.642Z",
+      "id": "ixsld1",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9512286186218262,
+          "index": 14,
+          "word": "##en",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9016024470329285,
+          "index": 19,
+          "word": "Mass",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Anthropogenic warming is driving sustained glacier mass loss worldwide, threatening seasonal meltwater supplies and contributing to sea-level rise.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:37:48.915Z"
+    },
+    {
+      "title": "Can AI Agents Repair Patient World Models?",
+      "url": "https://arxiv.org/abs/2612.13763",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13763v1 Announce Type: new \nAbstract: AI agents that edit a patient world model's weights, an instance of weight-space programming, can repair its drug effect on the question asked, yet lea",
+      "category": "ai-agents",
+      "difficulty": 4,
+      "confidence": 0.9744113469900346,
+      "crawledAt": "2026-12-10T19:25:24.636Z",
+      "id": "m61c59",
+      "entities": [],
+      "summary": " AI agents can edit a patient's weight to repair the drug's effect. The question is a question of whether or not the drug affects the patient.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:38:37.676Z"
+    },
+    {
+      "title": "Async Attention",
+      "url": "https://arxiv.org/abs/2612.13771",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13771v1 Announce Type: new \nAbstract: Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory. We intr",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.9462024659241609,
+      "crawledAt": "2026-12-10T19:25:24.813Z",
+      "id": "9s2wgh",
+      "entities": [],
+      "summary": " Long-context LLM decoding is slow and memory-intensive since layers wait for attention to read a growing KV cache that fills scarce GPU memory.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:38:51.416Z"
+    },
+    {
+      "title": "PKET: A Transformer with Photonic Kernel Self-Attention for Rotating Machinery Fault Diagnosis",
+      "url": "https://arxiv.org/abs/2612.13788",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13788v1 Announce Type: new \nAbstract: Rotating-machinery fault diagnosis is challenged by interference and noise that mask weak fault signatures, speed-dependent changes that increase intra",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.3628651804250828,
+      "crawledAt": "2026-12-10T19:25:25.197Z",
+      "id": "j3d32r",
+      "entities": [],
+      "summary": " The diagnosis is challenged by interference and noise that mask weak fault signatures. It is also challenged by noise that masks weak fault signs.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:39:08.391Z"
+    },
+    {
+      "title": "A Deconfounded Memory Mechanism for Machine Learning Engineer Agent Systems",
+      "url": "https://arxiv.org/abs/2612.14007",
+      "source": "arXiv Machine Learning",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14007v1 Announce Type: new \nAbstract: The memory mechanisms of large language model (LLM)-based agents enable cross-episode self-improvement, expanding their ability to automate the end-to-",
+      "category": "ai-agents",
+      "difficulty": 5,
+      "confidence": 0.5933479562665748,
+      "crawledAt": "2026-12-10T19:25:25.587Z",
+      "id": "4943wf",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8579715490341187,
+          "index": 4,
+          "word": "##founded",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.8691547513008118,
+          "index": 10,
+          "word": "Machine",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9813638925552368,
+          "index": 11,
+          "word": "Learning",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.8454077839851379,
+          "index": 12,
+          "word": "Engineer",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The memory mechanisms of large language models can be used to improve the quality of the language. The memory of large-scale language models is a key part of the process.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:39:29.809Z"
+    },
+    {
+      "title": "Dial2Lang: Distilling Linguistic Memory for Emergent Language and Zero-Shot Transfer with LLMs",
+      "url": "https://arxiv.org/abs/2612.13755",
+      "source": "arXiv Computation and Language",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13755v1 Announce Type: new \nAbstract: Enabling agents to develop and share emergent language is a key challenge for scalable multi-agent systems, particularly in the context of large langua",
+      "category": "infrastructure",
+      "difficulty": 4,
+      "confidence": 0.3948128914978229,
+      "crawledAt": "2026-12-10T19:25:26.808Z",
+      "id": "6669if",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.8074839115142822,
+          "index": 26,
+          "word": "LL",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The new language is a key challenge for multi-agent systems. The language can be used to develop and share emergent language.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:40:30.708Z"
+    },
+    {
+      "title": "SeaMem: Structured Evidence Access for Long-Term Agent Memory",
+      "url": "https://arxiv.org/abs/2612.13756",
+      "source": "arXiv Computation and Language",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13756v1 Announce Type: new \nAbstract: Memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts. Yet every memory system we rep",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.5472497475690892,
+      "crawledAt": "2026-12-10T19:25:26.998Z",
+      "id": "4sopp2",
+      "entities": [],
+      "summary": " The new memory systems for long-horizon agents expose more of the history to the model through richer stores or longer contexts.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:40:39.844Z"
+    },
+    {
+      "title": "High-Fertility Languages Reason in Compressed, Load-Bearing Chains",
+      "url": "https://arxiv.org/abs/2612.13913",
+      "source": "arXiv Computation and Language",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13913v1 Announce Type: new \nAbstract: Tokenizer fertility, or the average number of tokens needed to encode a fixed amount of content for a tokenizer, can be an order of magnitude higher in",
+      "category": "safety-ethics",
+      "difficulty": 3,
+      "confidence": 0.2504232162580735,
+      "crawledAt": "2026-12-10T19:25:27.584Z",
+      "id": "jeg5rm",
+      "entities": [],
+      "summary": " The average number of tokens needed to encode a token is an order of magnitude higher in a tokenizer. The average amount of tokens is a fixed amount of content.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:41:13.431Z"
+    },
+    {
+      "title": "Who Said That? Identity and Intent in Coding-Agent Handoffs",
+      "url": "https://arxiv.org/abs/2612.13980",
+      "source": "arXiv Computation and Language",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13980v1 Announce Type: new \nAbstract: The critical moment in a coding-agent handoff comes after delivery: when the receiving agent decides what a message means and acts on it. Two backgroun",
+      "category": "developer-tool",
+      "difficulty": 3,
+      "confidence": 0.5241990319035579,
+      "crawledAt": "2026-12-10T19:25:27.773Z",
+      "id": "lzq58j",
+      "entities": [],
+      "summary": " The critical moment in a coding-agent handoff comes after delivery. The receiving agent decides what a message means and acts on it.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:41:22.010Z"
+    },
+    {
+      "title": "Preserving Task Principles in Recursive Self-Play",
+      "url": "https://arxiv.org/abs/2612.14114",
+      "source": "arXiv Computation and Language",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14114v1 Announce Type: new \nAbstract: Task-generating recursive self-play enables language models to improve through iterative task generation and learning. However, its learning objective ",
+      "category": "creative-ai",
+      "difficulty": 3,
+      "confidence": 0.31381119706097205,
+      "crawledAt": "2026-12-10T19:25:28.545Z",
+      "id": "nxe1l6",
+      "entities": [],
+      "summary": " The new language model can improve through iterative task generation and learning. Its learning objective is to improve through the learning objective.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:42:01.705Z"
+    },
+    {
+      "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+      "url": "https://arxiv.org/abs/2612.13801",
+      "source": "arXiv Software Engineering",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "low",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13801v1 Announce Type: new \nAbstract: Agent harnesses are often dismissed as thin wrappers around a model, yet running the same M4 checkpoint across eight mainstream coding harnesses on 230",
+      "category": "developer-tool",
+      "difficulty": 4,
+      "confidence": 0.2814493230519535,
+      "crawledAt": "2026-12-10T19:25:20.491Z",
+      "id": "7hfjwd",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8361160755157471,
+          "index": 12,
+          "word": "E",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The new harnesses run the same M4 checkpoint as other harnesses. The harnesses are available on the same platform as the M4.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:42:39.195Z"
+    },
+    {
+      "title": "Automated Diagnosis and Repair of Failing Tests in Continuous Integration: A Production System",
+      "url": "https://arxiv.org/abs/2612.14604",
+      "source": "arXiv Software Engineering",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "low",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14604v1 Announce Type: new \nAbstract: Coding agents built on large language models (LLMs) propose fixes for failing tests. Industrial reports count merged fixes. For an intermittent test, o",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.3009108560912193,
+      "crawledAt": "2026-12-10T19:25:21.458Z",
+      "id": "f8v157",
+      "entities": [],
+      "summary": "Coding agents built on large language models (LLMs) propose fixes for failing tests. Industrial reports count merged fixes. For an intermittent test, o.m. arXiv:2612.14604v1 Announce Type: new.1464v1.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:43:48.988Z"
+    },
+    {
+      "title": "From Software Engineer to Vibe Coder: How LLMs are Redefining Computer Programming",
+      "url": "https://arxiv.org/abs/2612.14747",
+      "source": "arXiv Software Engineering",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "low",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14747v1 Announce Type: new \nAbstract: This perspective article reframes computer programming in response to multi-modal large language model (MLLM) coding agents. Past definitions of the pr",
+      "category": "developer-tool",
+      "difficulty": 3,
+      "confidence": 0.73572622878968,
+      "crawledAt": "2026-12-10T19:25:21.817Z",
+      "id": "k2w88a",
+      "entities": [],
+      "summary": " This perspective article reframes computer programming in response to multi-modal large language model (MLLM) coding agents.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:44:11.880Z"
+    },
+    {
+      "title": "Preserving Developer Intent in AI-Assisted Software Engineering: A Vision and a Research Roadmap",
+      "url": "https://arxiv.org/abs/2612.14807",
+      "source": "arXiv Software Engineering",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "low",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14807v1 Announce Type: new \nAbstract: AI coding agents are changing what developers produce: instead of code, developers increasingly express intent, i.e., goals, requirements, constraints,",
+      "category": "developer-tool",
+      "difficulty": 7,
+      "confidence": 0.9744027802524339,
+      "crawledAt": "2026-12-10T19:25:22.015Z",
+      "id": "xjhtph",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9970210194587708,
+          "index": 11,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9586115479469299,
+          "index": 13,
+          "word": "As",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9599693417549133,
+          "index": 14,
+          "word": "##sist",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9836886525154114,
+          "index": 15,
+          "word": "##ed",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " AI coding agents are changing what developers produce. Instead of code, developers increasingly express intent, i.e.e., goals, requirements, constraints, and constraints.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:44:24.339Z"
+    },
+    {
+      "title": "DBCooker: A Database Kernel-Specialized Coding Agent Harness",
+      "url": "https://arxiv.org/abs/2612.13739",
+      "source": "arXiv Software Engineering",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "low",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.13739v1 Announce Type: cross \nAbstract: Database kernels continuously incorporate new built-in functions to support diverse applications. Synthesizing these native functions is highly compl",
+      "category": "developer-tool",
+      "difficulty": 4,
+      "confidence": 0.9793094899882826,
+      "crawledAt": "2026-12-10T19:25:22.571Z",
+      "id": "tssrs4",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9909682273864746,
+          "index": 1,
+          "word": "DB",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9567618370056152,
+          "index": 2,
+          "word": "##C",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "ArXiv:2612. arXiv. arxiv: 2612.13739v1 Announce Type: cross-type: cross type: cross types.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:45:00.253Z"
+    },
+    {
+      "title": "Transformal: Towards Semantically Faithful Formal Repository Translation in the Wild",
+      "url": "https://arxiv.org/abs/2612.14408",
+      "source": "arXiv Software Engineering",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "low",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14408v1 Announce Type: cross \nAbstract: Large verified developments are scattered across proof systems with different logics, such as Coq, Isabelle, and Lean. Formal repository translation ",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.3530133454165138,
+      "crawledAt": "2026-12-10T19:25:22.945Z",
+      "id": "uxkdab",
+      "entities": [],
+      "summary": " The project is based on the work of Coq, Isabelle and other logics. The project has been funded by the U.S. government.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:45:22.323Z"
+    },
+    {
+      "title": "Mentaid OS: a declarative architecture for wearable embedded systems",
+      "url": "https://arxiv.org/abs/2612.14534",
+      "source": "arXiv Software Engineering",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "low",
+      "pubDate": "2026-12-10T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.14534v1 Announce Type: cross \nAbstract: Wearable health research needs devices that combine sensing, stimulation, storage and wireless links, but rewriting the firmware that ties them toget",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.5325362557958063,
+      "crawledAt": "2026-12-10T19:25:23.133Z",
+      "id": "6uqgod",
+      "entities": [],
+      "summary": " Wearable health research needs devices that combine sensing, stimulation, storage and wireless links. Wearable devices can combine sensing and storage with wireless links.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:45:32.741Z"
+    },
+    {
+      "title": "The Stop AI Now Plan",
+      "url": "https://www.alignmentforum.org/posts/rJqezTYK52JHw8ZtY/the-stop-ai-now-sain-plan-1",
+      "source": "Alignment Forum",
+      "source_domain": "alignmentforum.org",
+      "source_category": "safety",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T04:27:28.000Z",
+      "metaDescription": "This is a copy of my essay The SAIN Plan.  I've also Tweeted about it here.\n---------------------------------------------------------------------------------------------------\nThe world should seek to",
+      "category": "ai-agents",
+      "difficulty": 5,
+      "confidence": 0.9318290396858795,
+      "crawledAt": "2026-12-10T19:24:29.690Z",
+      "id": "xu30f3",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9849086999893188,
+          "index": 2,
+          "word": "Stop",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9845043420791626,
+          "index": 3,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9920412302017212,
+          "index": 4,
+          "word": "Now",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9676851034164429,
+          "index": 5,
+          "word": "Plan",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " This is a copy of my essay The SAIN Plan. I've also Tweeted about it here. The world should seek to seek to be better.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:45:52.303Z"
+    },
+    {
+      "title": "Always-On AI Agents Are Not Actually Always On",
+      "url": "https://pub.towardsai.net/always-on-ai-agents-are-not-actually-always-on-de577ca514ae?source=rss----98111c9905da---4",
+      "source": "Towards AI",
+      "source_domain": "pub.towardsai.net",
+      "source_category": "medium",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T03:29:26.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 3,
+      "confidence": 0.9401250083001746,
+      "crawledAt": "2026-12-10T19:24:36.778Z",
+      "id": "1idfqv",
+      "entities": [],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:45:52.394Z"
+    },
     {
       "title": "Test-Driven Development with Claude Code",
       "url": "https://pub.towardsai.net/test-driven-development-with-claude-code-6090961ab768?source=rss----98111c9905da---4",
@@ -39,6 +2274,53 @@
       "summary": " A test proves something only if you saw it fail first. The test is a test of something onlyif you saw something first.",
       "language": "en",
       "processed_at": "2026-12-10T02:45:34.281Z"
+    },
+    {
+      "title": "Accelerating Color’s beta development with open models",
+      "url": "https://huggingface.co/blog/color-speech",
+      "source": "Hugging Face Blog",
+      "source_domain": "huggingface.co",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "metaDescription": "",
+      "category": "model-release",
+      "difficulty": 5,
+      "confidence": 0.3815325956462484,
+      "crawledAt": "2026-12-10T19:23:53.866Z",
+      "id": "qqu95f",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9802842736244202,
+          "index": 5,
+          "word": "Color",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:45:52.660Z"
+    },
+    {
+      "title": "Decision models as rerankers in Weaviate",
+      "url": "https://weaviate.io/blog/decision-models-as-rerankers-in-weaviate",
+      "source": "Weaviate Blog",
+      "source_domain": "weaviate.io",
+      "source_category": "tools",
+      "source_priority": "medium",
+      "pubDate": "2026-12-10T00:00:00.000Z",
+      "metaDescription": "Weaviate's first decision model integration is live! Build a Pokédex in Weaviate that searches text, then reranks Pokémon with a Jev or OpenAI decision model.",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.35308185148772603,
+      "crawledAt": "2026-12-10T19:24:32.724Z",
+      "id": "n6xu7e",
+      "entities": [],
+      "summary": " Weaviate's first decision model integration is live. Build a Pokémon that searches text, then reranks Pokémon with a Jev or OpenAI decision model.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:46:03.002Z"
     },
     {
       "title": "CellGemma Beat the Average. How Accurate Was That Average to Begin With?",
@@ -83,6 +2365,50 @@
       "summary": "Community discussion about AI developments and related topics.",
       "language": "en",
       "processed_at": "2026-12-10T02:46:05.313Z"
+    },
+    {
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog",
+      "source_domain": "blog.google",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-09T22:30:00.000Z",
+      "metaDescription": "Use your Google AI Ultra plan with Gemini 4 in Amp, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "category": "ai-agents",
+      "difficulty": 5,
+      "confidence": 0.8290894649433184,
+      "crawledAt": "2026-12-10T19:24:02.428Z",
+      "id": "o0erfl",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9686267971992493,
+          "index": 3,
+          "word": "Google",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9960103631019592,
+          "index": 4,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9934372305870056,
+          "index": 5,
+          "word": "Ultra",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Gemini 4 in Amp, fx from Vercel, Hermes Agent, Hermes Agents, omp, OpenClaw, OpenCode, and Pi.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:46:15.757Z"
     },
     {
       "title": "Microsoft finally addresses years of complaints about Windows Search",
@@ -745,6 +3071,25 @@
       "processed_at": "2026-12-10T02:50:08.481Z"
     },
     {
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI Blog",
+      "source_domain": "blog.google",
+      "source_category": "company",
+      "source_priority": "high",
+      "pubDate": "2026-12-09T17:00:00.000Z",
+      "metaDescription": "Google is co-designing Policy Compass, an AI assistant to help policymakers test draft policies in South Africa. Get the details.",
+      "category": "creative-ai",
+      "difficulty": 5,
+      "confidence": 0.2879862074074819,
+      "crawledAt": "2026-12-10T19:24:02.562Z",
+      "id": "b796vc",
+      "entities": [],
+      "summary": " Google is co-designing Policy Compass, an AI assistant to help policymakers test policies in South Africa. Get the details.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:46:25.318Z"
+    },
+    {
       "title": "How to Build a Search Engine That Learns From Every Search",
       "url": "https://levelup.gitconnected.com/how-to-build-a-search-engine-that-learns-from-every-search-fc8b32ac6c91?source=rss----5517fd7b58a6---4",
       "source": "Level Up Coding",
@@ -990,6 +3335,82 @@
       "summary": " The code is a short, reviewable description of what your code should do before an AI coding agent implements it.",
       "language": "en",
       "processed_at": "2026-12-10T02:53:06.973Z"
+    },
+    {
+      "title": "The pandas DataFrame: Make Working With Data Delightful",
+      "url": "https://realpython.com/pandas-dataframe/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-09T14:00:00.000Z",
+      "metaDescription": "The pandas DataFrame is a structure that contains two-dimensional data and its corresponding labels. DataFrames are widely used in data science, machine learning, scientific computing, and many other ",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.4722656668759198,
+      "crawledAt": "2026-12-10T19:25:36.942Z",
+      "id": "7lw7i7",
+      "entities": [],
+      "summary": " The pandas DataFrame is a structure that contains two-dimensional data and its corresponding labels. DataFrames are widely used in data science and machine learning.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:46:48.571Z"
+    },
+    {
+      "title": "Use PyQt's QThread to Prevent Freezing GUIs",
+      "url": "https://realpython.com/python-pyqt-qthread/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-09T14:00:00.000Z",
+      "metaDescription": "PyQt graphical user interface (GUI) applications have a main thread of execution that runs the event loop and GUI. If you launch a long-running task in this thread, then your GUI will freeze until the",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.26137667422446176,
+      "crawledAt": "2026-12-10T19:25:37.631Z",
+      "id": "gd1ap8",
+      "entities": [],
+      "summary": " PyQt graphical user interface (GUI) applications have a main thread of execution. If you launch a long-running task in this thread, then your GUI will freeze until the end of the thread.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:47:27.494Z"
+    },
+    {
+      "title": "Jupyter Notebook: An Introduction",
+      "url": "https://realpython.com/jupyter-notebook-introduction/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-09T14:00:00.000Z",
+      "metaDescription": "The Jupyter Notebook is an open source web application that you can use to create and share documents that contain live code, equations, visualizations, and text. Jupyter Notebook is maintained by the",
+      "category": "research-paper",
+      "difficulty": 3,
+      "confidence": 0.35227239575918534,
+      "crawledAt": "2026-12-10T19:25:37.793Z",
+      "id": "w96an1",
+      "entities": [],
+      "summary": " The Jupyter Notebook is an open source web application that you can use to create and share documents that contain live code, equations, visualizations, and text. JupYter NoteBook is maintained by the Jupyster Notebooks.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:47:43.583Z"
+    },
+    {
+      "title": "Refactoring Python Applications for Simplicity",
+      "url": "https://realpython.com/python-refactoring/",
+      "source": "Real Python",
+      "source_domain": "realpython.com",
+      "source_category": "tutorial",
+      "source_priority": "medium",
+      "pubDate": "2026-12-09T14:00:00.000Z",
+      "metaDescription": "Do you want simpler Python code? You always start a project with the best intentions, a clean codebase, and a nice structure. But over time, there are changes to your apps, and things can get a little",
+      "category": "safety-ethics",
+      "difficulty": 3,
+      "confidence": 0.389909583960487,
+      "crawledAt": "2026-12-10T19:25:37.958Z",
+      "id": "c2wmea",
+      "entities": [],
+      "summary": "Over time, there are changes to your apps, and things can get a little changes. But over time, things can also get alittle changes to their apps.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:47:54.070Z"
     },
     {
       "title": "The Download: AI maps the world, and reverse game theory",
@@ -1607,6 +4028,25 @@
       "processed_at": "2026-12-10T03:01:16.135Z"
     },
     {
+      "title": "NemesIIS : Which ASP.NET apps should you check first?",
+      "url": "https://sourcegraph.com/blog/dotnet-framework-aspnet-cve-2026-142748-find-affected-apps",
+      "source": "Sourcegraph Blog",
+      "source_domain": "sourcegraph.com",
+      "source_category": "developer",
+      "source_priority": "medium",
+      "pubDate": "2026-12-08T00:00:00.000Z",
+      "metaDescription": "Patch affected hosts now, then use these searches to find first-party applications to check.",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.3844737339210306,
+      "crawledAt": "2026-12-10T19:25:14.182Z",
+      "id": "a4b427",
+      "entities": [],
+      "summary": " Patch affected hosts now, then use these searches to find first-party applications to check. Use these searches for first- party applications to find the applications.",
+      "language": "en",
+      "processed_at": "2026-12-10T19:48:15.092Z"
+    },
+    {
       "title": "When Can We Trust a Proof the Computer Has Checked?",
       "url": "https://www.youtube.com/watch?v=phJuX__-a5Q",
       "source": "Machine Learning Street Talk",
@@ -1645,19 +4085,20 @@
       "processed_at": "2026-12-10T03:01:16.633Z"
     }
   ],
-  "processedAt": "2026-12-10T03:01:16.638Z",
+  "processedAt": "2026-12-10T19:48:15.095Z",
   "categories": [
-    "developer-tool",
     "creative-ai",
-    "industry-news",
-    "ai-agents",
-    "product-launch",
-    "safety-ethics",
     "infrastructure",
-    "research-paper"
+    "product-launch",
+    "ai-agents",
+    "model-release",
+    "developer-tool",
+    "safety-ethics",
+    "research-paper",
+    "industry-news"
   ],
   "processingMethod": "ai-powered",
-  "newArticlesProcessed": 58,
-  "dailyArticlesCount": 58,
+  "newArticlesProcessed": 74,
+  "dailyArticlesCount": 132,
   "filterDate": "2026-12-10"
 }
