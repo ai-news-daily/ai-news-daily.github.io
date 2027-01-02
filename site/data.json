@@ -1,9 +1,441 @@
 {
-  "crawledAt": "2027-01-01T22:02:11.800Z",
+  "crawledAt": "2027-01-02T05:38:00.578Z",
   "totalSources": 70,
-  "totalArticles": 785,
+  "totalArticles": 759,
   "aiFilterUsed": true,
   "articles": [
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49216v1 Announce Type: new \nAbstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However,",
+      "category": "infrastructure",
+      "difficulty": 6,
+      "confidence": 0.8059865308854615,
+      "crawledAt": "2027-01-02T05:37:47.953Z",
+      "id": "whwuf4",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9345205426216125,
+          "index": 30,
+          "word": "Language",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9259301424026489,
+          "index": 31,
+          "word": "Model",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:38:11.596Z"
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49247v1 Announce Type: new \nAbstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tamperi",
+      "category": "ai-agents",
+      "difficulty": 8,
+      "confidence": 0.9754279539552325,
+      "crawledAt": "2027-01-02T05:37:48.079Z",
+      "id": "gf6m1k",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9864327311515808,
+          "index": 2,
+          "word": "Agent",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9817973375320435,
+          "index": 4,
+          "word": "Native",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9963600039482117,
+          "index": 5,
+          "word": "Co",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8381354212760925,
+          "index": 6,
+          "word": "##mp",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9852160215377808,
+          "index": 7,
+          "word": "##liance",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9691771268844604,
+          "index": 8,
+          "word": "Database",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-MISC",
+          "score": 0.9952182769775391,
+          "index": 26,
+          "word": "EU",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9941184520721436,
+          "index": 27,
+          "word": "AI",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9966357350349426,
+          "index": 28,
+          "word": "Act",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "B-ORG",
+          "score": 0.8583146333694458,
+          "index": 30,
+          "word": "D",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Organisations that run AI agents in regulated work must keep automatic records of what they did. Organisations must protect them against tamperi.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:38:20.879Z"
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49305v1 Announce Type: new \nAbstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communic",
+      "category": "safety-ethics",
+      "difficulty": 4,
+      "confidence": 0.7057572495705823,
+      "crawledAt": "2027-01-02T05:37:48.384Z",
+      "id": "5kje4",
+      "entities": [],
+      "summary": " Language models can report on their internal states, but it is unclear whether these reports reflect internal representations. It is unclear if the reports reflect expectations or expectations.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:38:47.664Z"
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49306v1 Announce Type: new \nAbstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, sy",
+      "category": "developer-tool",
+      "difficulty": 4,
+      "confidence": 0.9840148016443759,
+      "crawledAt": "2027-01-02T05:37:48.500Z",
+      "id": "khoffe",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9734300374984741,
+          "index": 10,
+          "word": "Sc",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "In the absence of a suitable metadata schema for these data artifacts, sy. arXiv: 2612.49306v1 Announce Type: New.49 306v1.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:39:00.703Z"
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49312v1 Announce Type: new \nAbstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The work",
+      "category": "creative-ai",
+      "difficulty": 7,
+      "confidence": 0.4606018724877021,
+      "crawledAt": "2027-01-02T05:37:48.609Z",
+      "id": "txjn5x",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.9530032277107239,
+          "index": 20,
+          "word": "Workshop",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9829509854316711,
+          "index": 21,
+          "word": "on",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9471977353096008,
+          "index": 22,
+          "word": "Logic",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8543466925621033,
+          "index": 23,
+          "word": "and",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9576288461685181,
+          "index": 24,
+          "word": "Practice",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9371305704116821,
+          "index": 25,
+          "word": "of",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9686960577964783,
+          "index": 26,
+          "word": "Programming",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The work is presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The work includes abstracts and position papers for the work.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:39:10.331Z"
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49335v1 Announce Type: new \nAbstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and deco",
+      "category": "developer-tool",
+      "difficulty": 3,
+      "confidence": 0.45699818588258223,
+      "crawledAt": "2027-01-02T05:37:48.726Z",
+      "id": "xe2wuh",
+      "entities": [],
+      "summary": " Deploying a tool on an edge device means lossy cuts at every layer, from control flow to weights, reasoning, model and deco.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:39:19.174Z"
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49353v1 Announce Type: new \nAbstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a popul",
+      "category": "safety-ethics",
+      "difficulty": 4,
+      "confidence": 0.344182579434991,
+      "crawledAt": "2027-01-02T05:37:48.936Z",
+      "id": "qcp2q3",
+      "entities": [
+        {
+          "entity": "I-MISC",
+          "score": 0.8004576563835144,
+          "index": 4,
+          "word": "##t",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.9130356311798096,
+          "index": 5,
+          "word": "Group",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " A misaligned or misused AI may attempt to manipulate a popul. A mis aligned or misusing AI may try to manipulate an AI.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:39:35.880Z"
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49363v1 Announce Type: new \nAbstract: Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two",
+      "category": "creative-ai",
+      "difficulty": 4,
+      "confidence": 0.25235445590527444,
+      "crawledAt": "2027-01-02T05:37:49.029Z",
+      "id": "2i1d32",
+      "entities": [
+        {
+          "entity": "B-MISC",
+          "score": 0.9136670231819153,
+          "index": 8,
+          "word": "LL",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-MISC",
+          "score": 0.8960619568824768,
+          "index": 9,
+          "word": "##M",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " The new book is published in the book \"The New Year's Book, The New Year’s Book, \"The Book, the New Year, The Book, A New Year. The New Book, The New Book. The Book. A New Book of",
+      "language": "en",
+      "processed_at": "2027-01-02T05:39:52.072Z"
+    },
+    {
+      "title": "Imitating Human Mouse Movement with Diffusion Models, Action Chunking and Noise Control",
+      "url": "https://arxiv.org/abs/2612.49391",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49391v1 Announce Type: new \nAbstract: Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their m",
+      "category": "creative-ai",
+      "difficulty": 6,
+      "confidence": 0.29751981219557005,
+      "crawledAt": "2027-01-02T05:37:49.130Z",
+      "id": "38o5l7",
+      "entities": [
+        {
+          "entity": "B-ORG",
+          "score": 0.9945322275161743,
+          "index": 4,
+          "word": "Human",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9986118674278259,
+          "index": 5,
+          "word": "Mouse",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-ORG",
+          "score": 0.9981091618537903,
+          "index": 6,
+          "word": "Movement",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": " Research has shown that diffusion models make strong behavior-cloning policies because they keep the variety of human behavior. We re-implement their m.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:40:03.510Z"
+    },
+    {
+      "title": "FullStackArena: Evaluating Browser Agents in Dynamic and Temporally Evolving Full-Stack Environments",
+      "url": "https://arxiv.org/abs/2612.49404",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49404v1 Announce Type: new \nAbstract: Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and ",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.2837410798554018,
+      "crawledAt": "2027-01-02T05:37:49.242Z",
+      "id": "3vr4nv",
+      "entities": [],
+      "summary": "Existing browser-use benchmarks largely assume a classical, static web architecture. In contrast, today's web relies heavily on dynamic, stateful, and stateful.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:40:12.725Z"
+    },
+    {
+      "title": "SAGEflex: A Platform for Scalable Agent-based Grid-Edge Flexibility",
+      "url": "https://arxiv.org/abs/2612.49421",
+      "source": "arXiv AI",
+      "source_domain": "arxiv.org",
+      "source_category": "research",
+      "source_priority": "high",
+      "pubDate": "2027-01-02T05:00:00.000Z",
+      "metaDescription": "arXiv:2612.49421v1 Announce Type: new \nAbstract: To accommodate growing variable renewable generation and electrical demand without time-consuming and capital-intense network reinforcement, it is impo",
+      "category": "infrastructure",
+      "difficulty": 3,
+      "confidence": 0.5123696007012222,
+      "crawledAt": "2027-01-02T05:37:49.451Z",
+      "id": "bsbd6b",
+      "entities": [],
+      "summary": " The new system is designed to accommodate growing renewable generation and electrical demand without time-consuming and capital-intense network reinforcement.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:40:31.340Z"
+    },
     {
       "title": "6 Python Libraries for TOML Files, Async Caches, Clean Shutdowns, Killable Jobs and Cron Checks…",
       "url": "https://python.plainenglish.io/6-python-libraries-for-toml-files-async-caches-clean-shutdowns-killable-jobs-and-cron-checks-e1735b8c00d4?source=rss----78073def27b8---4",
@@ -1084,6 +1516,50 @@
       "summary": "Community discussion about AI developments and related topics.",
       "language": "en",
       "processed_at": "2027-01-01T12:24:55.870Z"
+    },
+    {
+      "title": "Will AI Break Encryption, Cryptography, Security & Privacy? | Lex Fridman Podcast #508",
+      "url": "https://www.youtube.com/watch?v=NljjYWP_4g0",
+      "source": "Lex Fridman",
+      "source_domain": "youtube.com",
+      "source_category": "youtube",
+      "source_priority": "high",
+      "pubDate": "2026-12-31T23:18:28.000Z",
+      "metaDescription": "",
+      "category": "ai-agents",
+      "difficulty": 5,
+      "confidence": 0.5186885729786812,
+      "crawledAt": "2027-01-02T05:37:39.434Z",
+      "id": "x5lb4z",
+      "entities": [
+        {
+          "entity": "B-PER",
+          "score": 0.991924524307251,
+          "index": 21,
+          "word": "Lex",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9972168803215027,
+          "index": 22,
+          "word": "Fr",
+          "start": null,
+          "end": null
+        },
+        {
+          "entity": "I-PER",
+          "score": 0.9501072764396667,
+          "index": 23,
+          "word": "##id",
+          "start": null,
+          "end": null
+        }
+      ],
+      "summary": "Community discussion about AI developments and related topics.",
+      "language": "en",
+      "processed_at": "2027-01-02T05:40:43.360Z"
     },
     {
       "title": "3 AI agents, same idea, 36 seconds",
@@ -23855,1296 +24331,25 @@
       "summary": "OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
       "language": "en",
       "processed_at": "2026-12-18T20:32:44.085Z"
-    },
-    {
-      "title": "A probability-anchored method for second-stage adjudication of suspected duplicate reports in pharmacovigilance: algorithm development and validation",
-      "url": "https://arxiv.org/abs/2612.27260",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27260v1 Announce Type: new \nAbstract: Background: Duplicate adverse event reports may distort statistical analyses and impede human review in pharmacovigilance. Computational requirements l",
-      "category": "safety-ethics",
-      "difficulty": 4,
-      "confidence": 0.25250858265011716,
-      "crawledAt": "2026-12-18T14:49:45.428Z",
-      "id": "s3tlyh",
-      "entities": [],
-      "summary": "ArXiv:2612.27260v1. arXiv. arxiv: 2612. 27260v.1. Announce Type: new type: new. Type: New.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:52:43.317Z"
-    },
-    {
-      "title": "Reliable Activation Steering under Sampling",
-      "url": "https://arxiv.org/abs/2612.27282",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27282v1 Announce Type: new \nAbstract: Activation steering offers a lightweight way to control the behavior of a language model without modifying its weights. Despite the probabilistic natur",
-      "category": "safety-ethics",
-      "difficulty": 4,
-      "confidence": 0.3141861969555072,
-      "crawledAt": "2026-12-18T14:49:45.475Z",
-      "id": "pylosn",
-      "entities": [
-        {
-          "entity": "B-PER",
-          "score": 0.999239444732666,
-          "index": 9,
-          "word": "Sam",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-PER",
-          "score": 0.9084873795509338,
-          "index": 10,
-          "word": "##pling",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " A language model can control the behavior of a language model without modifying its weights. Activation steering is a lightweight way to control the behaviour of alanguage model.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:52:49.247Z"
-    },
-    {
-      "title": "From Assistants to Coworkers: AI Agents in the Enterprise",
-      "url": "https://arxiv.org/abs/2612.27320",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27320v1 Announce Type: new \nAbstract: AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not ",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.9582462077594139,
-      "crawledAt": "2026-12-18T14:49:45.527Z",
-      "id": "yc1foa",
-      "entities": [],
-      "summary": " AI agents now read company records, use production tools, and sometimes act without case-by-case approval. This paper studies them as deployments, not as deployments.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:52:54.942Z"
-    },
-    {
-      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
-      "url": "https://arxiv.org/abs/2612.27331",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27331v1 Announce Type: new \nAbstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challengi",
-      "category": "ai-agents",
-      "difficulty": 6,
-      "confidence": 0.9694617547432929,
-      "crawledAt": "2026-12-18T14:49:45.580Z",
-      "id": "azuovh",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.8900425434112549,
-          "index": 4,
-          "word": "Large",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8811984062194824,
-          "index": 8,
-          "word": "##ized",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8821845054626465,
-          "index": 10,
-          "word": "##led",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8480657935142517,
-          "index": 11,
-          "word": "Trials",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8144997358322144,
-          "index": 14,
-          "word": "Evaluation",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The question: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs?",
-      "language": "en",
-      "processed_at": "2026-12-18T14:53:01.019Z"
-    },
-    {
-      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
-      "url": "https://arxiv.org/abs/2612.27408",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27408v1 Announce Type: new \nAbstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from co",
-      "category": "safety-ethics",
-      "difficulty": 3,
-      "confidence": 0.39429405621407,
-      "crawledAt": "2026-12-18T14:49:45.634Z",
-      "id": "htztl4",
-      "entities": [],
-      "summary": " The LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from co-workers.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:53:06.069Z"
-    },
-    {
-      "title": "acumen: optimizing package-specific agentic skills",
-      "url": "https://arxiv.org/abs/2612.27552",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27552v1 Announce Type: new \nAbstract: General-purpose coding agents can use written instructions (agent skills) to acquire package-specific knowledge without modifying model parameters. It ",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.9418398352895722,
-      "crawledAt": "2026-12-18T14:49:45.786Z",
-      "id": "ge538e",
-      "entities": [],
-      "summary": " The new version of the new software is available to all users. It is designed to provide information on how to use the software.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:53:27.013Z"
-    },
-    {
-      "title": "Refit: LLM-Driven Adaptation of MAPF Algorithms to New Agent Models",
-      "url": "https://arxiv.org/abs/2612.27557",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27557v1 Announce Type: new \nAbstract: Multi-agent path finding (MAPF) algorithms assume agents that occupy one cell, whereas warehouse robots differ in size, occupy several cells and sweep ",
-      "category": "ai-agents",
-      "difficulty": 6,
-      "confidence": 0.30990792039369575,
-      "crawledAt": "2026-12-18T14:49:45.840Z",
-      "id": "pzdkty",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.8776153922080994,
-          "index": 4,
-          "word": "LL",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8522129654884338,
-          "index": 22,
-          "word": "Agent",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The warehouse is a warehouse that is located in the U.S. and is located near the city of San Francisco.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:53:32.740Z"
-    },
-    {
-      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
-      "url": "https://arxiv.org/abs/2612.27668",
-      "source": "arXiv AI",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27668v1 Announce Type: new \nAbstract: As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstr",
-      "category": "ai-agents",
-      "difficulty": 6,
-      "confidence": 0.9763843835326187,
-      "crawledAt": "2026-12-18T14:49:46.054Z",
-      "id": "9n90bt",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9840293526649475,
-          "index": 5,
-          "word": "AI",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8173117637634277,
-          "index": 7,
-          "word": "Built",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " As AI coding agents take on more work, the focus of the work is on how to work with the software.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:53:57.130Z"
-    },
-    {
-      "title": "MoWorld-1.5: A Reconstruction-Native World Model for Navigable 3D Worlds",
-      "url": "https://arxiv.org/abs/2612.27264",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27264v1 Announce Type: new \nAbstract: Building interactive and simulation-ready 3D worlds from limited observations is a central goal of world models. Prevailing video generation-centered m",
-      "category": "creative-ai",
-      "difficulty": 8,
-      "confidence": 0.4042612232476702,
-      "crawledAt": "2026-12-18T14:49:49.031Z",
-      "id": "43g1ia",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.9018306732177734,
-          "index": 4,
-          "word": "##ld",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9660304188728333,
-          "index": 14,
-          "word": "World",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.922140896320343,
-          "index": 15,
-          "word": "Model",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-MISC",
-          "score": 0.9022209644317627,
-          "index": 17,
-          "word": "Na",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9176485538482666,
-          "index": 19,
-          "word": "##gable",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9904860854148865,
-          "index": 20,
-          "word": "3D",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9817095994949341,
-          "index": 21,
-          "word": "Worlds",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "ArXiv:2612.27264v1 Announce Type: Building interactive and simulation-ready 3D worlds from limited observations.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:54:22.366Z"
-    },
-    {
-      "title": "SAEarth: Interpreting Earth Embeddings with Sparse Representations and LLM Agents",
-      "url": "https://arxiv.org/abs/2612.27330",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27330v1 Announce Type: new \nAbstract: Earth embeddings encode rich geospatial information, but their dimensions are not interpretable, hampering downstream applications. Here, we translate ",
-      "category": "creative-ai",
-      "difficulty": 6,
-      "confidence": 0.4015127327661547,
-      "crawledAt": "2026-12-18T14:49:49.089Z",
-      "id": "fhz5cu",
-      "entities": [],
-      "summary": " The dimensions are not interpretable, hampering downstream applications. Here, we translate. arXiv: 2612.27330v1 Announce Type: New Type: Earth embeddings encode rich geospatial information.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:54:30.170Z"
-    },
-    {
-      "title": "PixelPrism: Efficient High-Res Pixel Diffusion with High-Fidelity Preview",
-      "url": "https://arxiv.org/abs/2612.27478",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27478v1 Announce Type: new \nAbstract: Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. However, most of them have not sufficiently addressed effici",
-      "category": "infrastructure",
-      "difficulty": 4,
-      "confidence": 0.2536962427866652,
-      "crawledAt": "2026-12-18T14:49:49.322Z",
-      "id": "wuluf",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.8692746162414551,
-          "index": 4,
-          "word": "##P",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The Pixel diffusion models are strong text-to-image generators with high pixel-level fidelity. Most of them have not sufficiently addressed effici.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:54:55.100Z"
-    },
-    {
-      "title": "Beyond Object-Centric Explanations: A Mechanistic View of Spatial Reasoning in Vision-Language Models",
-      "url": "https://arxiv.org/abs/2612.27517",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27517v1 Announce Type: new \nAbstract: We peek into the inner workings of vision-language models (VLMs) and provide a mechanistic account of how they perform spatial reasoning, a foundationa",
-      "category": "creative-ai",
-      "difficulty": 6,
-      "confidence": 0.2828354947190502,
-      "crawledAt": "2026-12-18T14:49:49.382Z",
-      "id": "vhe3vg",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9373132586479187,
-          "index": 5,
-          "word": "Ce",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-MISC",
-          "score": 0.884227991104126,
-          "index": 24,
-          "word": "Vision",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8677629232406616,
-          "index": 26,
-          "word": "Language",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.941697895526886,
-          "index": 27,
-          "word": "Models",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " Aims to explain how vision-language models work. A foundationa foundationa is based on a model of the human brain.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:54:59.896Z"
-    },
-    {
-      "title": "FlowGuide: Future Motion-Aware Attention with Hazard Anticipation for Monocular End-to-End Driving",
-      "url": "https://arxiv.org/abs/2612.27577",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27577v1 Announce Type: new \nAbstract: Despite rapid progress in end-to-end autonomous driving, two questions often remain open for learned driving policies that map camera images directly t",
-      "category": "infrastructure",
-      "difficulty": 4,
-      "confidence": 0.6892498865033727,
-      "crawledAt": "2026-12-18T14:49:49.505Z",
-      "id": "fstoye",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.9144849181175232,
-          "index": 22,
-          "word": "##oc",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The question is open for learned driving policies. The answer to the question is still open. The question will be answered in the future.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:55:11.267Z"
-    },
-    {
-      "title": "Zero-Shot Document Image Quality Assessment from a Vision-Language Model's Internal States",
-      "url": "https://arxiv.org/abs/2612.27669",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27669v1 Announce Type: new \nAbstract: Document Image Quality Assessment (DIQA) estimates how readable a captured document page is. Existing methods score the image itself, with handcrafted ",
-      "category": "creative-ai",
-      "difficulty": 6,
-      "confidence": 0.26847315219796386,
-      "crawledAt": "2026-12-18T14:49:49.615Z",
-      "id": "4lqpoy",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9789699912071228,
-          "index": 12,
-          "word": "Vision",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9858338236808777,
-          "index": 14,
-          "word": "Language",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9743877053260803,
-          "index": 15,
-          "word": "Model",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Existing methods score the image itself, with handcrafted handcrafted. Existing methods are used to score the images.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:55:21.644Z"
-    },
-    {
-      "title": "Pantin: Predicting 3D Articulations From Continuous Representations",
-      "url": "https://arxiv.org/abs/2612.27679",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27679v1 Announce Type: new \nAbstract: Predicting the kinematics of objects from a single static pose is an ambiguous problem. When it stands still, a closet door may slide or swing. Recent ",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.28515589720010404,
-      "crawledAt": "2026-12-18T14:49:49.668Z",
-      "id": "7o1loi",
-      "entities": [],
-      "summary": " The kinematics of objects from a single static pose is an ambiguous problem. When it stands still, a closet door may slide or swing.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:55:27.671Z"
-    },
-    {
-      "title": "TICK: Self-Grounding from Unlabeled Videos for Open-World Activity Recognition",
-      "url": "https://arxiv.org/abs/2612.27717",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27717v1 Announce Type: new \nAbstract: Open-world activity recognition requires identifying actions without relying on predefined candidate vocabularies. Although vision-language models (VLM",
-      "category": "creative-ai",
-      "difficulty": 6,
-      "confidence": 0.3458832687437549,
-      "crawledAt": "2026-12-18T14:49:49.724Z",
-      "id": "oex3rj",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9212853908538818,
-          "index": 17,
-          "word": "Open",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9668419361114502,
-          "index": 19,
-          "word": "World",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9887004494667053,
-          "index": 20,
-          "word": "Act",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9663539528846741,
-          "index": 21,
-          "word": "##ivity",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8668546080589294,
-          "index": 22,
-          "word": "Re",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8700670599937439,
-          "index": 23,
-          "word": "##cognition",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Vision-language models (VLM) require identifying actions without relying on predefined candidate vocabularies. VLM: Open-world activity recognition requires identifying actions.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:55:34.343Z"
-    },
-    {
-      "title": "RigiTree: Pose-Free 4D Reconstruction of Dynamic Urban Scenes from a Moving Camera Rig",
-      "url": "https://arxiv.org/abs/2612.27727",
-      "source": "arXiv Computer Vision",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27727v1 Announce Type: new \nAbstract: Reconstructing dynamic urban scenes from RGB videos requires disentangling camera motion, scene geometry, and object motion. Existing methods often sim",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.2990121897377117,
-      "crawledAt": "2026-12-18T14:49:49.781Z",
-      "id": "rppexf",
-      "entities": [],
-      "summary": " The new video is a new version of the original version of this article. The new version is a version of a new series of videos.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:55:41.723Z"
-    },
-    {
-      "title": "MinervaE: Training an Open-Source Multilingual MoE with Two Pivot Languages",
-      "url": "https://arxiv.org/abs/2612.27322",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27322v1 Announce Type: new \nAbstract: Large Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque. While rec",
-      "category": "creative-ai",
-      "difficulty": 6,
-      "confidence": 0.3320726985421135,
-      "crawledAt": "2026-12-18T14:49:49.925Z",
-      "id": "esalvj",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.8648332953453064,
-          "index": 9,
-          "word": "Source",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8225733637809753,
-          "index": 11,
-          "word": "##ling",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8670147061347961,
-          "index": 12,
-          "word": "##ual",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The Language Models (LLMs) are increasingly capable, yet the data and training processes underlying their capabilities often remain opaque.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:55:52.136Z"
-    },
-    {
-      "title": "Toward Living Surveys: A Typed Relation Graph for Generating and Updating Literature Reviews",
-      "url": "https://arxiv.org/abs/2612.27329",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27329v1 Announce Type: new \nAbstract: Automatic survey generation is typically cast as multi-document summarization: each paper is compressed into a summary before writing, the relations be",
-      "category": "infrastructure",
-      "difficulty": 5,
-      "confidence": 0.31433432063203487,
-      "crawledAt": "2026-12-18T14:49:49.977Z",
-      "id": "1d99gt",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.804533064365387,
-          "index": 19,
-          "word": "##dating",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8586134910583496,
-          "index": 20,
-          "word": "Literature",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9833288192749023,
-          "index": 21,
-          "word": "Reviews",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The New York City-based study of the world's top 10, the world of the country's largest survey.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:55:57.776Z"
-    },
-    {
-      "title": "Tool Use and Reasoning are Key to Weight Space Programming with Open-Weight LLMs",
-      "url": "https://arxiv.org/abs/2612.27474",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27474v1 Announce Type: new \nAbstract: Recent research has added another skill to the list of Large Language Model (LLM) capabilities: Weight-space programming (WSP). WSP describes the act o",
-      "category": "infrastructure",
-      "difficulty": 3,
-      "confidence": 0.36397620938752234,
-      "crawledAt": "2026-12-18T14:49:50.090Z",
-      "id": "6a2xj0",
-      "entities": [],
-      "summary": " Recent research has added another skill to the list of Large Language Model (LXM) capabilities. WSP describes the act of the LXM as \"act of the act\"",
-      "language": "en",
-      "processed_at": "2026-12-18T14:56:10.947Z"
-    },
-    {
-      "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
-      "url": "https://arxiv.org/abs/2612.27532",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27532v1 Announce Type: new \nAbstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs ",
-      "category": "creative-ai",
-      "difficulty": 4,
-      "confidence": 0.4182339926769642,
-      "crawledAt": "2026-12-18T14:49:50.202Z",
-      "id": "38ht31",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.889828085899353,
-          "index": 8,
-          "word": "As",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:56:22.790Z"
-    },
-    {
-      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
-      "url": "https://arxiv.org/abs/2612.27710",
-      "source": "arXiv Computation and Language",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27710v1 Announce Type: new \nAbstract: Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is ",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.7210667441868588,
-      "crawledAt": "2026-12-18T14:49:50.420Z",
-      "id": "r54hx0",
-      "entities": [],
-      "summary": " Language-model coders that score research documentation are often validated against a few human labels. We ask whether agreement between two coders is between them.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:56:47.083Z"
-    },
-    {
-      "title": "Gated multi-view prototype learning with an implicit graph representation for seizure onset zone localization",
-      "url": "https://arxiv.org/abs/2612.27307",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27307v1 Announce Type: new \nAbstract: Intracranial EEG recordings vary across patients and recording sites, making it difficult to identify which signal patterns support seizure onset zone ",
-      "category": "developer-tool",
-      "difficulty": 3,
-      "confidence": 0.3104336217539309,
-      "crawledAt": "2026-12-19T04:40:21.836Z",
-      "id": "9rbst4",
-      "entities": [],
-      "summary": "Intracranial EEG recordings vary across patients and recording sites. It is difficult to identify which signal patterns support seizure onset zone.",
-      "language": "en",
-      "processed_at": "2026-12-19T04:43:57.022Z"
-    },
-    {
-      "title": "LeShell: Planning on the Gaussian Shell of LeWorldModel",
-      "url": "https://arxiv.org/abs/2612.27309",
-      "source": "arXiv Machine Learning",
-      "source_domain": "arxiv.org",
-      "source_category": "research",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T05:00:00.000Z",
-      "metaDescription": "arXiv:2612.27309v1 Announce Type: new \nAbstract: LeWorldModel (LeWM) uses SIGReg to regularize visual embeddings toward a standard isotropic Gaussian, stabilizing latent dynamics. In high dimensions, ",
-      "category": "infrastructure",
-      "difficulty": 8,
-      "confidence": 0.7799942467369854,
-      "crawledAt": "2026-12-19T04:40:21.966Z",
-      "id": "r87q43",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9770616292953491,
-          "index": 8,
-          "word": "G",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9401798844337463,
-          "index": 9,
-          "word": "##aus",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8386275768280029,
-          "index": 10,
-          "word": "##sian",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9059035181999207,
-          "index": 11,
-          "word": "Shell",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9752525687217712,
-          "index": 14,
-          "word": "##W",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.8213655352592468,
-          "index": 15,
-          "word": "##or",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.928623378276825,
-          "index": 16,
-          "word": "##ld",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9443612694740295,
-          "index": 17,
-          "word": "##M",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " The World's first ever \"World's First World\" was published in 2007. The first World's First \"World\" was released in 2009.",
-      "language": "en",
-      "processed_at": "2026-12-19T04:44:05.093Z"
-    },
-    {
-      "title": "Testing LLM Architectures, Part 2: Reasoning",
-      "url": "https://pub.towardsai.net/testing-llm-architectures-part-2-reasoning-04b190f7c3b5?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T03:07:03.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 5,
-      "confidence": 0.4174499806516177,
-      "crawledAt": "2026-12-18T04:48:27.775Z",
-      "id": "uks8q7",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.8248916864395142,
-          "index": 2,
-          "word": "LL",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.928378701210022,
-          "index": 3,
-          "word": "##M",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8056198954582214,
-          "index": 4,
-          "word": "Architecture",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:48:58.673Z"
-    },
-    {
-      "title": "Agent Skills: What They Are, How to Add One, and Why They Beat Fat Prompts",
-      "url": "https://pub.towardsai.net/agent-skills-what-they-are-how-to-add-one-and-why-they-beat-fat-prompts-0850fa220360?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T03:06:59.000Z",
-      "metaDescription": "Most people give AI agents new abilities by adding more instructions to their system prompts. They include every rule, example, and format…\nContinue reading on Towards AI »",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.8619692573510666,
-      "crawledAt": "2026-12-18T04:48:27.822Z",
-      "id": "s6iuir",
-      "entities": [],
-      "summary": " Most people give AI agents new abilities by adding more instructions to their system prompts. They include every rule, example, and format, and formats.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:49:07.166Z"
-    },
-    {
-      "title": "AI Agent Anatomy: From the Next Token to a Controlled Execution Loop",
-      "url": "https://pub.towardsai.net/ai-agent-anatomy-from-the-next-token-to-a-controlled-execution-loop-73c53c25a327?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T03:06:53.000Z",
-      "metaDescription": "One simulated checkout incident, nine mechanism demonstrations, and three controlled local studies.\nContinue reading on Towards AI »",
-      "category": "ai-agents",
-      "difficulty": 4,
-      "confidence": 0.9920435323614996,
-      "crawledAt": "2026-12-18T04:48:27.859Z",
-      "id": "mmrjtz",
-      "entities": [
-        {
-          "entity": "B-MISC",
-          "score": 0.9566946625709534,
-          "index": 1,
-          "word": "AI",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9445070624351501,
-          "index": 2,
-          "word": "Agent",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " One simulated checkout incident, nine mechanism demonstrations, and three controlled local studies. One simulated shopping experience, nine demonstration demonstrations, three controlled studies.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:49:13.406Z"
-    },
-    {
-      "title": "Your AI Agent Scored Higher After a Prompt Change. Was It Luck?",
-      "url": "https://pub.towardsai.net/ai-agent-prompt-change-real-gain-or-luck-a879edcfcc3b?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T03:06:48.000Z",
-      "metaDescription": "How to tell a real gain from noise with a short Python script, before you ship, switch models, or pay for fine-tuning\nContinue reading on Towards AI »",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.971018796736471,
-      "crawledAt": "2026-12-18T04:48:27.904Z",
-      "id": "6474h7",
-      "entities": [],
-      "summary": "Short Python script can tell a real gain from noise with a short Python script. Before you ship, switch models, or pay for fine-tuning.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:49:21.727Z"
-    },
-    {
-      "title": "Spec-Driven Development — Plan Mode or an SDD Framework: Spec Kit, OpenSpec, Kiro, BMAD and…",
-      "url": "https://pub.towardsai.net/spec-driven-development-plan-mode-or-an-sdd-framework-spec-kit-openspec-kiro-bmad-and-095bd6699231?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T03:06:43.000Z",
-      "metaDescription": "Plan mode as the starting point, four signals that it’s not enough, and which framework answers which. With a decision matrix.\nContinue reading on Towards AI »",
-      "category": "developer-tool",
-      "difficulty": 7,
-      "confidence": 0.9708530976389009,
-      "crawledAt": "2026-12-18T04:48:27.957Z",
-      "id": "m5wjhj",
-      "entities": [
-        {
-          "entity": "I-MISC",
-          "score": 0.8994976282119751,
-          "index": 9,
-          "word": "Mode",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "B-MISC",
-          "score": 0.9181439876556396,
-          "index": 12,
-          "word": "SD",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9926007390022278,
-          "index": 13,
-          "word": "##D",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9548854827880859,
-          "index": 14,
-          "word": "Framework",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8308178186416626,
-          "index": 18,
-          "word": "Kit",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.9706819653511047,
-          "index": 21,
-          "word": "##S",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-MISC",
-          "score": 0.8298464417457581,
-          "index": 22,
-          "word": "##pec",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": " Plan mode as the starting point, four signals that it’s not enough, and which framework answers which. With a decision matrix, the decision matrix will be revealed.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:49:29.088Z"
-    },
-    {
-      "title": "How to Build Your First AI Agent Without Coding",
-      "url": "https://pub.towardsai.net/how-to-build-your-first-ai-agent-without-coding-step-by-step-beginner-guide-6ef105d787ae?source=rss----98111c9905da---4",
-      "source": "Towards AI",
-      "source_domain": "pub.towardsai.net",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T03:06:41.000Z",
-      "metaDescription": "No coding degree required. Learn what AI agents really are, which tasks to hand over first, how to build one in four weeks, and how to…\nContinue reading on Towards AI »",
-      "category": "ai-agents",
-      "difficulty": 3,
-      "confidence": 0.9458678146763875,
-      "crawledAt": "2026-12-18T04:48:28.005Z",
-      "id": "hjyvyz",
-      "entities": [],
-      "summary": " No coding degree required. Learn what AI agents really are, which tasks to hand over first. Learn how to build one in four weeks.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:49:35.514Z"
-    },
-    {
-      "title": "Access your dot on Apple Watch",
-      "url": "https://www.youtube.com/watch?v=c0lNaI0BaUM",
-      "source": "OpenAI",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T02:54:31.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 4,
-      "confidence": 0.26435646503692845,
-      "crawledAt": "2026-12-18T04:48:38.777Z",
-      "id": "9zhnxm",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.9907469153404236,
-          "index": 5,
-          "word": "Apple",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9816818237304688,
-          "index": 6,
-          "word": "Watch",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:49:55.873Z"
-    },
-    {
-      "title": "The Insane Things People Are Doing With ChatGPT Skydive",
-      "url": "https://generativeai.pub/the-insane-things-people-are-doing-with-chatgpt-skydive-9f0121296754?source=rss----440100e76000---4",
-      "source": "Generative AI",
-      "source_domain": "generativeai.pub",
-      "source_category": "medium",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T01:40:53.000Z",
-      "metaDescription": "It filled out my job applications. Others used it to win at Clash Royale, control a robot, and build a free open-source copy of Skydive.\nContinue reading on Generative AI »",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.30251955856084484,
-      "crawledAt": "2026-12-18T04:48:32.358Z",
-      "id": "lytm75",
-      "entities": [],
-      "summary": " A free open-source version of Skydive is available for free. The free version of the Skydived version is available online.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:50:11.073Z"
-    },
-    {
-      "title": "What’s new for ChatGPT plugin developers",
-      "url": "https://www.youtube.com/watch?v=bu_S9DR5cjs",
-      "source": "OpenAI",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T01:18:17.000Z",
-      "metaDescription": "",
-      "category": "developer-tool",
-      "difficulty": 4,
-      "confidence": 0.781229282646532,
-      "crawledAt": "2026-12-18T04:48:38.809Z",
-      "id": "cucrjl",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.8991909027099609,
-          "index": 6,
-          "word": "Cha",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Discussion about AI models and tools mentioned in the title.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:50:11.116Z"
-    },
-    {
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "source": "Hugging Face Blog",
-      "source_domain": "huggingface.co",
-      "source_category": "company",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "metaDescription": "",
-      "category": "infrastructure",
-      "difficulty": 4,
-      "confidence": 0.28485474029710645,
-      "crawledAt": "2026-12-18T14:49:14.961Z",
-      "id": "anct6k",
-      "entities": [
-        {
-          "entity": "B-ORG",
-          "score": 0.9840540885925293,
-          "index": 12,
-          "word": "Lo",
-          "start": null,
-          "end": null
-        },
-        {
-          "entity": "I-ORG",
-          "score": 0.9350723624229431,
-          "index": 13,
-          "word": "##RA",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-18T14:57:10.551Z"
-    },
-    {
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "source": "OpenAI Blog",
-      "source_domain": "openai.com",
-      "source_category": "company",
-      "source_priority": "high",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "metaDescription": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.29771614107877314,
-      "crawledAt": "2026-12-18T20:25:28.586Z",
-      "id": "hw4w3v",
-      "entities": [],
-      "summary": " Use ChatGPT to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "language": "en",
-      "processed_at": "2026-12-18T20:33:08.099Z"
-    },
-    {
-      "title": "Multi-cluster is where you start, not where you end up",
-      "url": "https://www.together.ai/blog/multi-cluster-fine-tuning",
-      "source": "Together AI Blog",
-      "source_domain": "together.ai",
-      "source_category": "company",
-      "source_priority": "medium",
-      "pubDate": "2026-12-18T00:00:00.000Z",
-      "metaDescription": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
-      "category": "infrastructure",
-      "difficulty": 3,
-      "confidence": 0.5876754954280415,
-      "crawledAt": "2026-12-18T20:26:06.920Z",
-      "id": "x2oyac",
-      "entities": [],
-      "summary": " A portable dataplane, a cluster per workload, and a cluster of GPUs that scale with the job queue. Why a fine-tuning service is multi-cluster from day one, and how we run ours?",
-      "language": "en",
-      "processed_at": "2026-12-18T20:33:22.549Z"
-    },
-    {
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "source": "Hugging Face Blog",
-      "source_domain": "huggingface.co",
-      "source_category": "company",
-      "source_priority": "high",
-      "pubDate": "2026-12-17T22:51:03.000Z",
-      "metaDescription": "",
-      "category": "model-release",
-      "difficulty": 8,
-      "confidence": 0.9750095289212939,
-      "crawledAt": "2026-12-18T04:48:12.934Z",
-      "id": "g74ck3",
-      "entities": [
-        {
-          "entity": "I-ORG",
-          "score": 0.9280527830123901,
-          "index": 11,
-          "word": "##ot",
-          "start": null,
-          "end": null
-        }
-      ],
-      "summary": "Community discussion about AI developments and related topics.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:50:24.933Z"
-    },
-    {
-      "title": "Keep the day moving | with ChatGPT",
-      "url": "https://www.youtube.com/watch?v=G0-g_luTZMc",
-      "source": "OpenAI",
-      "source_domain": "youtube.com",
-      "source_category": "youtube",
-      "source_priority": "high",
-      "pubDate": "2026-12-17T22:32:30.000Z",
-      "metaDescription": "",
-      "category": "creative-ai",
-      "difficulty": 3,
-      "confidence": 0.262655648498646,
-      "crawledAt": "2026-12-18T04:48:38.840Z",
-      "id": "30yw4q",
-      "entities": [],
-      "summary": "Discussion about AI models and tools mentioned in the title.",
-      "language": "en",
-      "processed_at": "2026-12-18T04:50:24.974Z"
     }
   ],
-  "processedAt": "2027-01-01T22:07:33.938Z",
+  "processedAt": "2027-01-02T05:40:43.362Z",
   "categories": [
     "infrastructure",
-    "creative-ai",
     "ai-agents",
-    "industry-news",
-    "developer-tool",
-    "model-release",
     "safety-ethics",
+    "developer-tool",
+    "creative-ai",
+    "industry-news",
+    "model-release",
     "product-launch",
     "research-paper",
     "tutorial-guide"
   ],
   "processingMethod": "ai-powered",
-  "newArticlesProcessed": 20,
-  "existingArticlesKept": 807,
+  "newArticlesProcessed": 12,
+  "existingArticlesKept": 785,
   "cleanupApplied": true,
-  "cleanedUpCount": 42,
+  "cleanedUpCount": 38,
   "rollingWindowDays": 15
 }
